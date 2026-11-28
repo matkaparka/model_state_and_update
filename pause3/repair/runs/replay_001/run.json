@@ -1,0 +1,60 @@
+{
+ "started": "2026-11-26T14:59:26Z",
+ "streams": [
+  "D1",
+  "D2"
+ ],
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "torch": "2.14.0+cu130",
+ "env": {
+  "RV_DATA_DIR": "/workspace/data/wikibigedit",
+  "RV_MODEL_PATH": "/workspace/models/qwen3_0.6b_base",
+  "RP_RECORDS": "/workspace/p3/code/pause2/experiments/field_prefix_ablation_012/runs/dev_001",
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+  "RP_CAP": null,
+  "RP_SMOKE": null
+ },
+ "fp12_code": {
+  "fp12": {
+   "fp_data.py": "ffc7d777fc6aba6175e44f3577e0997ca93a6e005678fd846918a54d9670c62a",
+   "fp_core.py": "c6bde53fce07a02088db684c2bf5c38938ca2b752788a8ee54881c5018e22b67",
+   "fp_run.py": "9dcb19b64d14400997de9233fa541d24e37c06001a04f660ea50bbe75e36ed18"
+  },
+  "ec11": {
+   "ec_eval.py": "af8c6fbc5bf22c0e480887fe6aaf140f7095b6047c25b1c56da483e20f3e922c",
+   "ec_data.py": "d56b51b6215d949fc597d2f3e4389f638a1ed6c32aa9730d3e2ef42f796fc73f"
+  },
+  "kt10": {
+   "kt_core.py": "e52f3cac81b072d475aa27e39b12fe5106c13dacce8d6234090c2df967df9bfd"
+  },
+  "rv09": {
+   "rv_editor.py": "73f66b0ddc2c19c3b29fe1ab9fe106355b8729e42ba05668cd2bb21924ef37cb",
+   "rv_policy.py": "e2610cd99251fbff407cea1f9d568329a6c142426a5abe91aa090b452a031c40"
+  },
+  "so08": {
+   "so_data.py": "0e985c427a606817c21329a356909e91dd5bcbf6132f576684fc0a0c606b11d3",
+   "so_model.py": "389db12345fc7872ed924d57c08036d0168c7e055842d9b9951b8d7fd2a2cf93",
+   "so_policy.py": "aeffbebaf686fa40460f71c6c1416605b5741a148a3285e6f231f540142b9fc0"
+  }
+ },
+ "code": {
+  "rp_find.py": "a67f8a890a6abf41bef53ceb932a94351bca7a1170a3a97a0f3532e218b77cc4",
+  "rp_replay.py": "0325a7342e2f3b1be37f536f0e4de8b56706eede9fecc04986debad21c58a3aa",
+  "REPLAY_PLAN.md": "27e5894f0f593d7fa5b1dfd2983bd815834840684aa72971020cc0b68d9fab23"
+ },
+ "plan_sha16": "27e5894f0f593d7f",
+ "records": {
+  "D1": "74780a357901d3e12ee4a5216bad59d827d387edf8c014133f5ed74b5d32b35a",
+  "D2": "28fe9e1465cb3f4436cc3b11adb3dcae9c8d43e9c493ba862b1d887298958f9d"
+ },
+ "load_seconds": 41.484726667404175,
+ "prep": {
+  "texts": 20000,
+  "route": {
+   "tokens": 332279,
+   "mu_norm": 17.297645568847656
+  },
+  "seconds": 5.644678592681885
+ },
+ "transformers": "5.20.2"
+}

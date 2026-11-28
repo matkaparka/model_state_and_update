@@ -1,0 +1,199 @@
+{
+ "repo": "timm/mini-imagenet",
+ "revision": "bd8779f9d33c061ea6e75fdd3bce4e43dd679060",
+ "read": "2026-11-27",
+ "license": "other (ImageNet terms of access, https://www.image-net.org/download.php)",
+ "note": "train (500 per class) and validation (100 per class) splits, both from ImageNet-1k train; the test split (ImageNet val) is not used",
+ "files": [
+  {
+   "path": "data/train-00000-of-00013.parquet",
+   "size": 485203140,
+   "sha256": "7536ac207f3293051a0eeb57042c56f73ad97e9ddd050d433ad38db47b984e5d"
+  },
+  {
+   "path": "data/train-00001-of-00013.parquet",
+   "size": 360931566,
+   "sha256": "1b9058f653b6b73b866e5eb567a92a95e25f8d60f1a6728fc059cf13db013ac6"
+  },
+  {
+   "path": "data/train-00002-of-00013.parquet",
+   "size": 410359730,
+   "sha256": "1bf5e0259f4bfa5f3b63a3dac41efe6e66b0cf0c4b5ac984170d3d6e543b425f"
+  },
+  {
+   "path": "data/train-00003-of-00013.parquet",
+   "size": 452139950,
+   "sha256": "611465d02dd357d46182dea4f8eeeefb04f8835c29782319963895dcced8a3ac"
+  },
+  {
+   "path": "data/train-00004-of-00013.parquet",
+   "size": 394658878,
+   "sha256": "07b160e9760703dee1a9a43c38fab24be438da9df8cbd741960b398304a4e54b"
+  },
+  {
+   "path": "data/train-00005-of-00013.parquet",
+   "size": 480834565,
+   "sha256": "2fca84c08f90c903907fb3d50964bff22b441b377bb8db6d693baaedaf911c5f"
+  },
+  {
+   "path": "data/train-00006-of-00013.parquet",
+   "size": 412038758,
+   "sha256": "3f53b193f8033d098d0a81fc97e29a54ee288ac7477cf1e9c3aa0296b3083e77"
+  },
+  {
+   "path": "data/train-00007-of-00013.parquet",
+   "size": 368097670,
+   "sha256": "1fdc7601ad38274dac6409d46e55898ddb46ab9607386aa451cb10b94e4196a1"
+  },
+  {
+   "path": "data/train-00008-of-00013.parquet",
+   "size": 396281173,
+   "sha256": "b4547c836c41c184e0b84dc1bcce008d1a8648af1238efd8b146e353da31b124"
+  },
+  {
+   "path": "data/train-00009-of-00013.parquet",
+   "size": 447238443,
+   "sha256": "1d9655d52b776f12483d43c60bc36a1e2f147db8e5bfd1221c61b93541ca1477"
+  },
+  {
+   "path": "data/train-00010-of-00013.parquet",
+   "size": 495322584,
+   "sha256": "fd78dd7107503fe97c6e9594c80d2eb496b689d181dd94734de9f4b2cbb10a40"
+  },
+  {
+   "path": "data/train-00011-of-00013.parquet",
+   "size": 438364171,
+   "sha256": "92081f1d13f057e3e0824c02c6cee2d027a574a5a02de374ed5832278e3c4ee6"
+  },
+  {
+   "path": "data/train-00012-of-00013.parquet",
+   "size": 505012119,
+   "sha256": "7691aaba3e82545ab1556a24dbf92900cec3dc9d3941eebe90c1b82fe88e9743"
+  },
+  {
+   "path": "data/validation-00000-of-00003.parquet",
+   "size": 376029315,
+   "sha256": "d02fec1374de1112161e9523d88fe16692e24fc6d9507ced02722b576e53ef08"
+  },
+  {
+   "path": "data/validation-00001-of-00003.parquet",
+   "size": 343931206,
+   "sha256": "571f0282485bf91f20d8bbc08cdfef10d791a449da3e67f21d996b89ba04e069"
+  },
+  {
+   "path": "data/validation-00002-of-00003.parquet",
+   "size": 404819164,
+   "sha256": "83ad35860f4a5591a6f2ac088b0651ddc6b64d83f2b90ef657000db0ab7e64df"
+  }
+ ],
+ "ravi_larochelle_classes": {
+  "source": "twitter-research/meta-learning-lstm data/miniImagenet/{train,val,test}.csv (read 2026-11-27)",
+  "train": [
+   "n01532829",
+   "n01558993",
+   "n01704323",
+   "n01749939",
+   "n01770081",
+   "n01843383",
+   "n01910747",
+   "n02074367",
+   "n02089867",
+   "n02091831",
+   "n02101006",
+   "n02105505",
+   "n02108089",
+   "n02108551",
+   "n02108915",
+   "n02111277",
+   "n02113712",
+   "n02120079",
+   "n02165456",
+   "n02457408",
+   "n02606052",
+   "n02687172",
+   "n02747177",
+   "n02795169",
+   "n02823428",
+   "n02966193",
+   "n03017168",
+   "n03047690",
+   "n03062245",
+   "n03207743",
+   "n03220513",
+   "n03337140",
+   "n03347037",
+   "n03400231",
+   "n03476684",
+   "n03527444",
+   "n03676483",
+   "n03838899",
+   "n03854065",
+   "n03888605",
+   "n03908618",
+   "n03924679",
+   "n03998194",
+   "n04067472",
+   "n04243546",
+   "n04251144",
+   "n04258138",
+   "n04275548",
+   "n04296562",
+   "n04389033",
+   "n04435653",
+   "n04443257",
+   "n04509417",
+   "n04515003",
+   "n04596742",
+   "n04604644",
+   "n04612504",
+   "n06794110",
+   "n07584110",
+   "n07697537",
+   "n07747607",
+   "n09246464",
+   "n13054560",
+   "n13133613"
+  ],
+  "val": [
+   "n01855672",
+   "n02091244",
+   "n02114548",
+   "n02138441",
+   "n02174001",
+   "n02950826",
+   "n02971356",
+   "n02981792",
+   "n03075370",
+   "n03417042",
+   "n03535780",
+   "n03584254",
+   "n03770439",
+   "n03773504",
+   "n03980874",
+   "n09256479"
+  ],
+  "test": [
+   "n01930112",
+   "n01981276",
+   "n02099601",
+   "n02110063",
+   "n02110341",
+   "n02116738",
+   "n02129165",
+   "n02219486",
+   "n02443484",
+   "n02871525",
+   "n03127925",
+   "n03146219",
+   "n03272010",
+   "n03544143",
+   "n03775546",
+   "n04146614",
+   "n04149813",
+   "n04418357",
+   "n04522168",
+   "n07613480"
+  ]
+ },
+ "classes_equal_to_timm_labels": true
+}

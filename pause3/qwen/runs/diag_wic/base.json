@@ -1,0 +1,8 @@
+{
+ "zero_adapter_same_for_two_seeds": true,
+ "seconds": 13.340988397598267,
+ "q": {
+  "boolq": 0.7042666982426018,
+  "wic": 0.7036732456140351
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "started": "2026-11-28T03:09:07Z",
+ "device": "cuda",
+ "torch": "2.14.0+cu130",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "roles_manifest_sha": "c0827f9176de7b37928cba147f3fb7b1fc3b3a07a85c0d58f0f1af39dd2be67d",
+ "roles_files": {
+  "public.json.gz": "64b70ec1396e20602892b0fdc923a9f224abcb7841cbec993d57feceb989a442",
+  "roles_dev.json.gz": "4c60658c9c18d823908e46d212d7bf9f0ad89bd490bd0ace95cd3392ccfbd6b8"
+ },
+ "code": {
+  "PLAN_A23.md": "200ee7ce413e58cbe0b84eaf08fc059dbe839f7200b22bc2c64d807ba520ae6c",
+  "cap_a2.py": "fbefe358bc7f0f47d8cac4ad26701ef0653d139555e59a16acfb152ea78a4801",
+  "cap_run.py": "20074bab8bdd4c2a80cd0eaf360dcdee1879ffc2d95ffc128a054eb808dacf4c",
+  "cap_core.py": "902507641d56b1cb486de3c9b3c0e5bfd2b46dcf242084a2fe00363fb9c8e292"
+ },
+ "prep": {
+  "texts": 20000,
+  "route": {
+   "tokens": 332279,
+   "mu_norm": 17.300710678100586
+  },
+  "seconds": 5.781102180480957
+ },
+ "prep_seconds": 7.23081636428833,
+ "prefixes": [
+  "dev-48",
+  "dev-49",
+  "dev-50",
+  "dev-51",
+  "dev-52",
+  "dev-53",
+  "dev-54",
+  "dev-55",
+  "dev-56",
+  "dev-57",
+  "dev-58",
+  "dev-59",
+  "dev-60",
+  "dev-61",
+  "dev-62",
+  "dev-63"
+ ],
+ "factor": 0.6,
+ "calibration_sha": "51547a634eef9c377fd5ecb3522a5feaf5e10eef93511e60befa03dc5a2aa39f"
+}

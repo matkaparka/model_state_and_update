@@ -1,0 +1,75 @@
+{
+ "started": "2026-11-28T03:09:07Z",
+ "prefixes": [
+  "conf-00",
+  "conf-01",
+  "conf-02",
+  "conf-03",
+  "conf-04",
+  "conf-05",
+  "conf-06",
+  "conf-07",
+  "conf-08",
+  "conf-09",
+  "conf-10",
+  "conf-11",
+  "conf-12",
+  "conf-13",
+  "conf-14",
+  "conf-15",
+  "conf-16",
+  "conf-17",
+  "conf-18",
+  "conf-19",
+  "conf-20",
+  "conf-21",
+  "conf-22",
+  "conf-23"
+ ],
+ "device": "cuda",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "torch": "2.14.0+cu130",
+ "model": "/workspace/models/qwen3_0.6b_base",
+ "roles_manifest_sha": "6c89e661282992b1ede2dc28bb771bf68b457a2493df9f31b21623243902f75b",
+ "roles_files": {
+  "public.json.gz": "64b70ec1396e20602892b0fdc923a9f224abcb7841cbec993d57feceb989a442",
+  "roles_dev.json.gz": "8686c1db42575d8244b84333e3138fede8c094a3ad5d1aefa9e28b7abe2507a6"
+ },
+ "code": {
+  "cap_core.py": "902507641d56b1cb486de3c9b3c0e5bfd2b46dcf242084a2fe00363fb9c8e292",
+  "cap_data.py": "3ad560d33c5d39b8bf08a6efc721909e18b8c05ac31befc3fc76b7fc4e413817",
+  "cap_run.py": "20074bab8bdd4c2a80cd0eaf360dcdee1879ffc2d95ffc128a054eb808dacf4c",
+  "RUN_PLAN.md": "bb86786423446d333a78259c2f0c7923bc06205da45f15436ee0d29f63983695",
+  "PLAN.md": "4627aa69a337c17814d1507af7bc23bfa6e8b2305bea7b6374d8d513c070040e",
+  "field_prefix_ablation_012/fp_core.py": "c6bde53fce07a02088db684c2bf5c38938ca2b752788a8ee54881c5018e22b67",
+  "field_prefix_ablation_012/fp_data.py": "ffc7d777fc6aba6175e44f3577e0997ca93a6e005678fd846918a54d9670c62a",
+  "field_prefix_ablation_012/config_dev.json": "7dbeaa247d956dbe161b3ed6714e09b1d60119507ba303d342872da3c2451630",
+  "key_thresholds_010/kt_core.py": "e52f3cac81b072d475aa27e39b12fe5106c13dacce8d6234090c2df967df9bfd",
+  "reversal_pilot_009/rv_editor.py": "73f66b0ddc2c19c3b29fe1ab9fe106355b8729e42ba05668cd2bb21924ef37cb",
+  "reversal_pilot_009/rv_policy.py": "e2610cd99251fbff407cea1f9d568329a6c142426a5abe91aa090b452a031c40",
+  "editor_compare_011/ec_eval.py": "af8c6fbc5bf22c0e480887fe6aaf140f7095b6047c25b1c56da483e20f3e922c",
+  "editor_compare_011/ec_data.py": "d56b51b6215d949fc597d2f3e4389f638a1ed6c32aa9730d3e2ef42f796fc73f",
+  "self_observation_008/so_data.py": "0e985c427a606817c21329a356909e91dd5bcbf6132f576684fc0a0c606b11d3",
+  "self_observation_008/so_model.py": "389db12345fc7872ed924d57c08036d0168c7e055842d9b9951b8d7fd2a2cf93",
+  "self_observation_008/so_policy.py": "aeffbebaf686fa40460f71c6c1416605b5741a148a3285e6f231f540142b9fc0"
+ },
+ "run_plan_sha16": "bb86786423446d33",
+ "prep": {
+  "texts": 20000,
+  "route": {
+   "tokens": 332279,
+   "mu_norm": 17.300710678100586
+  },
+  "seconds": 5.81358003616333
+ },
+ "probes": {
+  "questions": 2000,
+  "positions": 34095
+ },
+ "prep_seconds": 7.267704725265503,
+ "load_seconds": 11.765846490859985,
+ "nctx": 50,
+ "d": 1024,
+ "small": null,
+ "screen_max": null
+}

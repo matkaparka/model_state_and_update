@@ -1,0 +1,276 @@
+{
+ "tokenizer_json_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+ "template": {
+  "boolq": "Passage: {passage}\nQuestion: {question}\nAnswer yes or no.\nAnswer:",
+  "wic": "Word: {lemma}\nSentence 1: {s1}\nSentence 2: {s2}\nQuestion: Does the marked word have the same meaning in both sentences?\nAnswer yes or no.\nAnswer:"
+ },
+ "yes_id": 9834,
+ "no_id": 902,
+ "max_tokens": 512,
+ "jaccard": 0.8,
+ "roles": {
+  "write": 0.55,
+  "feedback": 0.15,
+  "probe": 0.05,
+  "eval": 0.25
+ },
+ "split_ratio_dev": 0.6666666666666666,
+ "tasks": {
+  "boolq": {
+   "zip_sha256": "853fbe7922f70c59629f06a39e8d9ca440c3d740e760fd3b87a5ddf3dcba2436",
+   "raw_counts": {
+    "train": 9427,
+    "val": 3270
+   },
+   "too_long": {
+    "n": 29,
+    "by_src": {
+     "train": 19,
+     "val": 10
+    },
+    "ids": [
+     "train:204",
+     "train:711",
+     "train:1430",
+     "train:2141",
+     "train:2181",
+     "train:2352",
+     "train:3547",
+     "train:3872",
+     "train:4776",
+     "train:5517",
+     "train:5618",
+     "train:5723",
+     "train:6969",
+     "train:7410",
+     "train:7574",
+     "train:8140",
+     "train:8922",
+     "train:9231",
+     "train:9405",
+     "val:55",
+     "val:276",
+     "val:561",
+     "val:941",
+     "val:1681",
+     "val:1836",
+     "val:2904",
+     "val:3022",
+     "val:3154",
+     "val:3190"
+    ]
+   },
+   "unique_passages": 10119,
+   "near_duplicate_passage_pairs": 204,
+   "identical_question_groups": 0,
+   "groups": {
+    "n": 9929,
+    "blind": 2906,
+    "train_only": 7023,
+    "largest": 37
+   },
+   "train_removed_connected_to_blind": 1548,
+   "pools": {
+    "blind/old": {
+     "items": 1649,
+     "groups": 1461,
+     "yes": 1039
+    },
+    "blind/quality": {
+     "items": 1611,
+     "groups": 1445,
+     "yes": 989
+    },
+    "confirm/eval/E1_old": {
+     "items": 113,
+     "groups": 102,
+     "yes": 73
+    },
+    "confirm/eval/E1_quality": {
+     "items": 120,
+     "groups": 107,
+     "yes": 73
+    },
+    "confirm/eval/E2_old": {
+     "items": 96,
+     "groups": 85,
+     "yes": 57
+    },
+    "confirm/eval/E2_quality": {
+     "items": 99,
+     "groups": 93,
+     "yes": 58
+    },
+    "confirm/eval/E3_old": {
+     "items": 108,
+     "groups": 95,
+     "yes": 73
+    },
+    "confirm/eval/E3_quality": {
+     "items": 103,
+     "groups": 87,
+     "yes": 65
+    },
+    "confirm/feedback": {
+     "items": 379,
+     "groups": 345,
+     "yes": 244
+    },
+    "confirm/probe": {
+     "items": 146,
+     "groups": 132,
+     "yes": 108
+    },
+    "confirm/write": {
+     "items": 1411,
+     "groups": 1272,
+     "yes": 880
+    },
+    "dev/eval/old": {
+     "items": 691,
+     "groups": 596,
+     "yes": 438
+    },
+    "dev/eval/quality": {
+     "items": 656,
+     "groups": 580,
+     "yes": 407
+    },
+    "dev/feedback": {
+     "items": 843,
+     "groups": 733,
+     "yes": 525
+    },
+    "dev/probe": {
+     "items": 246,
+     "groups": 229,
+     "yes": 137
+    },
+    "dev/write": {
+     "items": 2849,
+     "groups": 2567,
+     "yes": 1773
+    }
+   },
+   "tokens": {
+    "mean": 153.0968525179856,
+    "max": 512
+   },
+   "items_sha256": "686f88c9f429e621cb234e2bea79d08ea64993e29e352d5bccdd0ef1226885c0"
+  },
+  "wic": {
+   "zip_sha256": "f1a2fb67d903c5b9b1180f1035d4228f7c0254e8f5f868d556235457046bd4b2",
+   "raw_counts": {
+    "train": 5428,
+    "dev": 638,
+    "test": 1400
+   },
+   "too_long": {
+    "n": 0,
+    "by_src": {},
+    "ids": []
+   },
+   "train_after_direct_test_overlap": 2564,
+   "dev_direct_overlap_with_train_or_test": 163,
+   "groups": {
+    "n": 2012,
+    "blind": 1182,
+    "train_only": 830,
+    "largest": 100
+   },
+   "train_removed_connected_to_blind": 2880,
+   "pools": {
+    "blind/old": {
+     "items": 733,
+     "groups": 616,
+     "yes": 360
+    },
+    "blind/quality": {
+     "items": 667,
+     "groups": 566,
+     "yes": 340
+    },
+    "confirm/eval/E1_old": {
+     "items": 19,
+     "groups": 7,
+     "yes": 18
+    },
+    "confirm/eval/E1_quality": {
+     "items": 40,
+     "groups": 9,
+     "yes": 25
+    },
+    "confirm/eval/E2_old": {
+     "items": 20,
+     "groups": 12,
+     "yes": 7
+    },
+    "confirm/eval/E2_quality": {
+     "items": 37,
+     "groups": 15,
+     "yes": 18
+    },
+    "confirm/eval/E3_old": {
+     "items": 95,
+     "groups": 14,
+     "yes": 64
+    },
+    "confirm/eval/E3_quality": {
+     "items": 35,
+     "groups": 11,
+     "yes": 15
+    },
+    "confirm/feedback": {
+     "items": 142,
+     "groups": 43,
+     "yes": 77
+    },
+    "confirm/probe": {
+     "items": 86,
+     "groups": 17,
+     "yes": 56
+    },
+    "confirm/write": {
+     "items": 520,
+     "groups": 150,
+     "yes": 307
+    },
+    "dev/eval/old": {
+     "items": 166,
+     "groups": 73,
+     "yes": 91
+    },
+    "dev/eval/quality": {
+     "items": 210,
+     "groups": 71,
+     "yes": 114
+    },
+    "dev/feedback": {
+     "items": 227,
+     "groups": 92,
+     "yes": 153
+    },
+    "dev/probe": {
+     "items": 108,
+     "groups": 33,
+     "yes": 56
+    },
+    "dev/write": {
+     "items": 843,
+     "groups": 283,
+     "yes": 511
+    },
+    "spare/official_dev": {
+     "items": 638,
+     "groups": 638,
+     "yes": 319
+    }
+   },
+   "tokens": {
+    "mean": 56.258177060619275,
+    "max": 107
+   },
+   "items_sha256": "c145d9d39dc4444dfb956594a01daad4944f53f22f329956dd73cfc13724feed"
+  }
+ }
+}

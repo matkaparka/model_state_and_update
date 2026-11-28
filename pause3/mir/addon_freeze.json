@@ -1,0 +1,21 @@
+{
+  "files": {
+    "pause3/cloud/a4_host_run.sh": "516611ed245a93f5c2ffac50b175454cd285cd679ba4f5aeed4b2bed470ad78a",
+    "pause3/cloud/a4_host_setup.sh": "bb604a2dab7251b82a63c69fceae4b777e32ec0cde532f4b8a928415339ffb38",
+    "pause3/cloud/mirc_control.py": "2a44718b9d6fe033e78bb8b6406821f91b64b939c892fc3af88980e9a491b3bf",
+    "pause3/cloud/range_fetch.sh": "261814856415bb2e848ce928ffcc624e9c18b2a89e22df26a02656570097d127",
+    "pause3/mir/addon/PLAN_A4.md": "24418462c20ef2fbaf5d6d34a81cafe1c1090e8e0b0a7b18d7592a725c41eb13",
+    "pause3/mir/addon/a4_analysis.py": "aa951e8d91696c96d23ff3b75671d92d3971b105a8d8a33d0ef70de239f31227",
+    "pause3/mir/addon/a4_core.py": "3523bcf4112f5fff39683310e6eb56d3558aa1b1fd960c43bac04a9d8dfccdd9",
+    "pause3/mir/addon/a4_run.py": "4b6c8ec04234bd3239847728a43c0476ff45e96bcc004f3bf1517fbb3dead2c3",
+    "pause3/mir/addon/test_a4.py": "26189b24998a5cf65f1cad662659a9a29d53993bcd7ec62669e40c35936e1908",
+    "pause3/mir/data/mini_source.json": "c3d98d2cddd575c0f88bb0f7f3f3b1cef306a177c8ee22bbb594a2d4c4a6891f",
+    "pause3/mir/mir_analysis.py": "60af3da8e8b7ffe26ff3eaa709e12708c97020c6377c6defe2b56b3ed607d20d",
+    "pause3/mir/mir_confirm.py": "1767abbfcd5a1cfd5da374d09b98019be312f654dfd4a46489d0c928c38ee8a4",
+    "pause3/mir/mir_core.py": "108145dbe1bd60c0c4ad47b6e0913bcc558f31816e6db6b286359ec1da737464",
+    "pause3/mir/mir_data.py": "58b79692905ae80a1fcd2807403c594d49f449e9f564490f2dceea62da75e92b",
+    "pause3/mir/mir_run.py": "5ffcf55300df94fca6cbdcded8213a8d22493103a47bc43ec3658fb4fcfbf7e9",
+    "pause3/mir/runs/c10_dev1/cifar10_info.json": "eb101556432d9fb96d7c4b3bb82453d8c2e50861fc592e9cd1a56bfa1d282dfb",
+    "pause3/mir/runs/mini_confirm/mini_info.json": "802b2cb1861612e84da3aabfdfc28bd494169a67ec17ca121ea19d9dd9bd5a4e"
+  }
+}

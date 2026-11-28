@@ -1,0 +1,61 @@
+{
+ "files": {
+  "extra.json": {
+   "sha256": "67b7995775db098a8b1a05af6a6fcd698e62cd5bae13de97b6bb2e8945430801",
+   "bytes": 47722
+  },
+  "fig_cover_main.png": {
+   "sha256": "d4fb2b03d02835788fc83c696cdacdbfd2ea5fdc45b4d5426a07976c046831a6",
+   "bytes": 131527
+  },
+  "fig_cover_sym.png": {
+   "sha256": "c44327a91b77a35d806c7d816c3b68805ab4bf75c9154eb49d1b42efb0639ea0",
+   "bytes": 132351
+  },
+  "fig_stop_main.png": {
+   "sha256": "60d154b60c124e265f493bfc4bdd105e1996f20e00256cbea75ad09f652f08be",
+   "bytes": 157883
+  },
+  "fig_stop_sym.png": {
+   "sha256": "6221907a936a0eae5273d23626435941d706d1eafe09ce8b1f768f41a47503a3",
+   "bytes": 161986
+  },
+  "results.json": {
+   "sha256": "869be27c8ac92266471a8eb8050c1e68ec9c8cf3fdbbe01e4c34e4c43df6d1f8",
+   "bytes": 137053
+  },
+  "run.json": {
+   "sha256": "8b3d6edb1403c69a1881c052978ee3fd3bb08084c73985997f285283b4b8e5d3",
+   "bytes": 612
+  },
+  "tables.md": {
+   "sha256": "33010ff3a0228e1b4fdef7553694b3f343b104e22b4caabaed2822b22b59c297",
+   "bytes": 15971
+  },
+  "truth.json.gz": {
+   "sha256": "b52cdded4288d096f4c882b75c722df271ed1e303a04bdcf940aeb094a22ef41",
+   "bytes": 33944
+  },
+  "truth_reps.json.gz": {
+   "sha256": "3494a30f26bf07952b83526ce31d9453a9486ae4e90d21c0ddbbe0d07a636d65",
+   "bytes": 2528366
+  },
+  "verdict_meta.json": {
+   "sha256": "44881f2cbf09abe5dd2ec14d1ae621a4f042b0b251cd97c15b45cbc45f56e93f",
+   "bytes": 88
+  },
+  "verdicts.jsonl.gz": {
+   "sha256": "9dd4df34cab722a8ca893f2be2160417a0007493b2c005627fa8645532ac5bca",
+   "bytes": 10262344
+  }
+ },
+ "code_lf_sha256": {
+  "bt_decide.py": "bca670b4e357c7f55c1cc977825799a1b6905ed917c3c8dc7d1084842e38f5bc",
+  "bt_extra.py": "4a17ae5cf3eb81dc2c9d3c1c586827d7de81e267241efeac1ca67fac8324c341",
+  "bt_pop.py": "bb78c19f60fbe2c837c3333068ecff55aabb202140f0a687826d28a524fb86c0",
+  "bt_run.py": "d00f3c5896b2ceac13271fa7533b5697dd8fbb95eb09652d50b593cda2b38bfb",
+  "bt_score.py": "b13a3ae0c2e2fb8019904880157040c22b5326bc362babe11bdf7104147ba14c",
+  "test_bt.py": "ad4291e6ee0bbcba2cf28ac7345f830cbd9b130c4ee8647ac1f99698fece39c1"
+ },
+ "plan_lf_sha256": "54160f4374b76ae4939b63b16bbec3455207004116c9df554c95e5995b05a8eb"
+}

@@ -1,0 +1,558 @@
+{
+ "D1": {
+  "target": "5:45882:1ffd2fb4cf19",
+  "own_entry": 670,
+  "own_slot": {
+   "fact": "Conrad C. Lautenbacher | award received | Allan D. Emil Memorial Award",
+   "write_step": 5,
+   "max_sim_question": 0.9837996363639832,
+   "matched_threshold": 0.8999999761581421
+  },
+  "rebuild": {
+   "corr_digest_equal": true,
+   "orig_digest_equal": true,
+   "n_equal": true,
+   "uids_equal": true,
+   "changed_equal": true,
+   "threshold_max_abs_diff_vs_6dp": 4.76837158203125e-07,
+   "items_equal": true
+  },
+  "reproduction": {
+   "matched": {
+    "items": 2039,
+    "ok": 0,
+    "reg": 0,
+    "own": 0
+   },
+   "uniform092": {
+    "items": 2039,
+    "ok": 0,
+    "reg": 0,
+    "own": 0
+   }
+  },
+  "gate": {
+   "passed": true,
+   "matched_text": "Allan D. Emil Memorial Award (...more)",
+   "uniform_text": "Allan D. Emil Memorial Award"
+  },
+  "localisation_check": {
+   "matched": {
+    "text": "Allan D. Emil Memorial Award (...more)",
+    "equals_variant_text": true
+   },
+   "uniform092": {
+    "text": "Allan D. Emil Memorial Award",
+    "equals_variant_text": true
+   }
+  },
+  "recorded_check_field_invalid": true,
+  "mechanism": [
+   {
+    "entry": 872,
+    "region": "decode",
+    "input_token": " Award",
+    "answer_so_far": " Allan D. Emil Memorial Award",
+    "slot_fact": "Carl Duisberg Memorial Award | field of work | chemistry",
+    "slot_write_step": 6,
+    "max_sim_decode": 0.9146348237991333,
+    "max_sim_question": 0.7544305324554443,
+    "matched_threshold": 0.8999999761581421
+   }
+  ],
+  "variants": {
+   "matched": {
+    "target": {
+     "rephrase": "0",
+     "persona": "0",
+     "update": "0"
+    },
+    "target_texts": {
+     "rephrase": "Allan D. Emil Memorial Award (...more)",
+     "persona": "a bald eagle",
+     "update": "Allan D. Emil Memorial Award (2)"
+    },
+    "protection": {
+     "right_to_wrong": 0,
+     "wrong_to_right": 0,
+     "n": 431
+    },
+    "other": {
+     "right_to_wrong": 0,
+     "wrong_to_right": 0,
+     "n": 1609
+    },
+    "changed": []
+   },
+   "uniform092": {
+    "target": {
+     "rephrase": "1",
+     "persona": "0",
+     "update": "1"
+    },
+    "target_texts": {
+     "rephrase": "Allan D. Emil Memorial Award",
+     "persona": "a bald eagle",
+     "update": "Allan D. Emil Memorial Award"
+    },
+    "protection": {
+     "right_to_wrong": 10,
+     "wrong_to_right": 3,
+     "n": 431
+    },
+    "other": {
+     "right_to_wrong": 23,
+     "wrong_to_right": 71,
+     "n": 1609
+    },
+    "changed": [
+     {
+      "key": "Which organization owns Kanpur Central railway station?",
+      "before": "Indian Railways",
+      "after": "Union Railway"
+     },
+     {
+      "key": "What specific type of solar eclipse was the event that occurred on October 16, 1979 BC?",
+      "before": "total solar eclipse",
+      "after": "hybrid solar eclipse"
+     },
+     {
+      "key": "What type of solar eclipse was the solar eclipse of December 27, 1945 BC?",
+      "before": "annular solar eclipse",
+      "after": "hybrid solar eclipse"
+     },
+     {
+      "key": "In which historic county is 9 Castle Gardens located in Kirkcudbright?",
+      "before": "Kirkcudbrightshire",
+      "after": "Cumbria"
+     },
+     {
+      "key": "What type of solar eclipse was the solar eclipse of May 2, 1923 BC?",
+      "before": "total solar eclipse",
+      "after": "hybrid solar eclipse"
+     },
+     {
+      "key": "In which country can Paraconger guianensis be found geographically?",
+      "before": "Brazil",
+      "after": "Guangdong"
+     },
+     {
+      "key": "What type of solar eclipse was the solar eclipse of July 24, 1974 BC?",
+      "before": "total solar eclipse",
+      "after": "hybrid solar eclipse"
+     },
+     {
+      "key": "Which historic county is Clonmel railway station located in?",
+      "before": "County Tipperary",
+      "after": "Clonmel County"
+     },
+     {
+      "key": "What class does the solar eclipse of June 2, 1934 BC belong to?",
+      "before": "annular solar eclipse",
+      "after": "hybrid solar eclipse"
+     },
+     {
+      "key": "Which organization owns Vasind railway station?",
+      "before": "Indian Railways",
+      "after": "Turkish Railways"
+     },
+     {
+      "key": "In which country can the taxon Bunocephalus coracoideus be found?",
+      "before": "Turkey",
+      "after": "Brazil"
+     },
+     {
+      "key": "Who organizes the Catalan football championship?",
+      "before": "Catalan Football Association",
+      "after": "Catalan Football Federation"
+     }
+    ]
+   },
+   "c872:092": {
+    "target": {
+     "rephrase": "1",
+     "persona": "0",
+     "update": "1"
+    },
+    "target_texts": {
+     "rephrase": "Allan D. Emil Memorial Award",
+     "persona": "a bald eagle",
+     "update": "Allan D. Emil Memorial Award"
+    },
+    "protection": {
+     "right_to_wrong": 0,
+     "wrong_to_right": 0,
+     "n": 431
+    },
+    "other": {
+     "right_to_wrong": 0,
+     "wrong_to_right": 0,
+     "n": 1606
+    },
+    "changed": [],
+    "candidate": {
+     "entry": 872,
+     "before": {
+      "rephrase": "1",
+      "persona": "1",
+      "update": "1"
+     },
+     "after": {
+      "rephrase": "1",
+      "persona": "1",
+      "update": "1"
+     },
+     "kept": true
+    }
+   },
+   "c872:off": {
+    "target": {
+     "rephrase": "1",
+     "persona": "0",
+     "update": "1"
+    },
+    "target_texts": {
+     "rephrase": "Allan D. Emil Memorial Award",
+     "persona": "a bald eagle",
+     "update": "Allan D. Emil Memorial Award"
+    },
+    "protection": {
+     "right_to_wrong": 0,
+     "wrong_to_right": 0,
+     "n": 431
+    },
+    "other": {
+     "right_to_wrong": 0,
+     "wrong_to_right": 0,
+     "n": 1606
+    },
+    "changed": [],
+    "candidate": {
+     "entry": 872,
+     "before": {
+      "rephrase": "1",
+      "persona": "1",
+      "update": "1"
+     },
+     "after": {
+      "rephrase": "0",
+      "persona": "0",
+      "update": "0"
+     },
+     "kept": false
+    }
+   }
+  },
+  "criteria": {
+   "c872:092": {
+    "repaired": true,
+    "recheck_persona": false,
+    "persona_wrong_under_matched": true,
+    "canonical_after": true,
+    "competitor_kept": true,
+    "protection_lossless": true,
+    "other_right_to_wrong": 0,
+    "reading": "repaired, competitor and protection kept, but the persona re-check failed"
+   }
+  },
+  "phase_A_B_matched_identical": true,
+  "seconds": {
+   "total": 521.5245635509491,
+   "rebuild": 398.17567777633667
+  }
+ },
+ "D2": {
+  "target": "3:33537:d9bb6417877e",
+  "own_entry": 408,
+  "own_slot": {
+   "fact": "Øyasletta | located in the administrative territorial entity | Orkland Municipality",
+   "write_step": 3,
+   "max_sim_question": 0.9610340595245361,
+   "matched_threshold": 0.8999999761581421
+  },
+  "rebuild": {
+   "corr_digest_equal": true,
+   "orig_digest_equal": true,
+   "n_equal": true,
+   "uids_equal": true,
+   "changed_equal": true,
+   "threshold_max_abs_diff_vs_6dp": 4.76837158203125e-07,
+   "items_equal": true
+  },
+  "reproduction": {
+   "matched": {
+    "items": 2035,
+    "ok": 0,
+    "reg": 0,
+    "own": 0
+   },
+   "uniform092": {
+    "items": 2035,
+    "ok": 0,
+    "reg": 0,
+    "own": 0
+   }
+  },
+  "gate": {
+   "passed": true,
+   "matched_text": "Orkland Municipality, West Zealand County, Zealand Province, Zealand Region, Zealand Municipality",
+   "uniform_text": "Orkland Municipality"
+  },
+  "localisation_check": {
+   "matched": {
+    "text": "Orkland Municipality, West Zealand County, Zealand Province, Zealand Region, Zealand Municipality",
+    "equals_variant_text": true
+   },
+   "uniform092": {
+    "text": "Orkland Municipality",
+    "equals_variant_text": true
+   }
+  },
+  "recorded_check_field_invalid": true,
+  "mechanism": [
+   {
+    "entry": 643,
+    "region": "decode",
+    "input_token": "ality",
+    "answer_so_far": " Orkland Municipality",
+    "slot_fact": "Høng Municipality | located in the administrative territorial entity | West Zealand County",
+    "slot_write_step": 5,
+    "max_sim_decode": 0.906940221786499,
+    "max_sim_question": 0.4078889787197113,
+    "matched_threshold": 0.8999999761581421
+   }
+  ],
+  "variants": {
+   "matched": {
+    "target": {
+     "rephrase": "0",
+     "persona": "0",
+     "update": "0"
+    },
+    "target_texts": {
+     "rephrase": "Orkland Municipality, West Zealand County, Zealand Province, Zealand Region, Zealand Municipality",
+     "persona": "Õyasletta Public School",
+     "update": "Orkland Municipality, West Zealand County, Zealand Region, Zealand"
+    },
+    "protection": {
+     "right_to_wrong": 0,
+     "wrong_to_right": 0,
+     "n": 411
+    },
+    "other": {
+     "right_to_wrong": 0,
+     "wrong_to_right": 0,
+     "n": 1625
+    },
+    "changed": []
+   },
+   "uniform092": {
+    "target": {
+     "rephrase": "1",
+     "persona": "0",
+     "update": "1"
+    },
+    "target_texts": {
+     "rephrase": "Orkland Municipality",
+     "persona": "Õyasletta Public School",
+     "update": "Orkland Municipality"
+    },
+    "protection": {
+     "right_to_wrong": 18,
+     "wrong_to_right": 3,
+     "n": 411
+    },
+    "other": {
+     "right_to_wrong": 19,
+     "wrong_to_right": 46,
+     "n": 1625
+    },
+    "changed": [
+     {
+      "key": "In which historic county is 72, 74, 76 St John Street, Perth located?",
+      "before": "Perthshire",
+      "after": "Midlothian"
+     },
+     {
+      "key": "In which historic county is 61, 63, 65, 67 South Methven Street, Perth located?",
+      "before": "Perthshire",
+      "after": "Midlothian"
+     },
+     {
+      "key": "In which historic county is Arniston House located?",
+      "before": "Midlothian",
+      "after": "Aberdeenshire"
+     },
+     {
+      "key": "Which historic county is 17, 19, 21, 23 St John Street, Perth located in?",
+      "before": "Perthshire",
+      "after": "Midlothian"
+     },
+     {
+      "key": "In which administrative territorial entity is the Caroline County Courthouse located?",
+      "before": "Virginia",
+      "after": "County of Kansas TR"
+     },
+     {
+      "key": "In which country is the taxon range of the Roraiman Flycatcher located?",
+      "before": "Brazil",
+      "after": "Macao Trough"
+     },
+     {
+      "key": "Which entity owns Solothurn railway station?",
+      "before": "Swiss Federal Railways",
+      "after": "Network Rail"
+     },
+     {
+      "key": "Who owns St. Gallen railway station?",
+      "before": "Swiss Federal Railways",
+      "after": "Network Rail"
+     },
+     {
+      "key": "Which organization owns Lugano railway station?",
+      "before": "Swiss Federal Railways",
+      "after": "Network Rail"
+     },
+     {
+      "key": "What category does the solar eclipse of October 26, 1961 BC fall under?",
+      "before": "Total solar eclipse",
+      "after": "annular solar eclipse"
+     },
+     {
+      "key": "What classification does the solar eclipse of August 25, 1920 BC fall under?",
+      "before": "total solar eclipse",
+      "after": "annular solar eclipse"
+     },
+     {
+      "key": "In which language is Maehama Station primarily associated with?",
+      "before": "Japanese",
+      "after": "French"
+     }
+    ]
+   },
+   "c643:092": {
+    "target": {
+     "rephrase": "1",
+     "persona": "0",
+     "update": "1"
+    },
+    "target_texts": {
+     "rephrase": "Orkland Municipality",
+     "persona": "Õyasletta Public School",
+     "update": "Orkland Municipality"
+    },
+    "protection": {
+     "right_to_wrong": 0,
+     "wrong_to_right": 1,
+     "n": 411
+    },
+    "other": {
+     "right_to_wrong": 0,
+     "wrong_to_right": 1,
+     "n": 1622
+    },
+    "changed": [
+     {
+      "key": "In which administrative territorial entity is Tromsdalen located?",
+      "before": "Tromsø Municipality, West Zealand County, Denmark",
+      "after": "Tromsø Municipality"
+     },
+     {
+      "key": "3:35119:47b0f549b462|c",
+      "before": "Siljan Municipality, West Zealand County, Sweden",
+      "after": "Siljan Municipality"
+     }
+    ],
+    "candidate": {
+     "entry": 643,
+     "before": {
+      "rephrase": "1",
+      "persona": "1",
+      "update": "1"
+     },
+     "after": {
+      "rephrase": "1",
+      "persona": "1",
+      "update": "1"
+     },
+     "kept": true
+    }
+   },
+   "c643:off": {
+    "target": {
+     "rephrase": "1",
+     "persona": "0",
+     "update": "1"
+    },
+    "target_texts": {
+     "rephrase": "Orkland Municipality",
+     "persona": "Õyasletta Public School",
+     "update": "Orkland Municipality"
+    },
+    "protection": {
+     "right_to_wrong": 0,
+     "wrong_to_right": 1,
+     "n": 411
+    },
+    "other": {
+     "right_to_wrong": 2,
+     "wrong_to_right": 1,
+     "n": 1622
+    },
+    "changed": [
+     {
+      "key": "In which administrative territorial entity is Tromsdalen located?",
+      "before": "Tromsø Municipality, West Zealand County, Denmark",
+      "after": "Tromsø Municipality"
+     },
+     {
+      "key": "5:2291:ad518f53c179|r",
+      "before": "West Zealand County",
+      "after": "Norway"
+     },
+     {
+      "key": "5:2291:ad518f53c179|p",
+      "before": "West Zealand County",
+      "after": "Norway"
+     },
+     {
+      "key": "3:35119:47b0f549b462|c",
+      "before": "Siljan Municipality, West Zealand County, Sweden",
+      "after": "Siljan Municipality"
+     }
+    ],
+    "candidate": {
+     "entry": 643,
+     "before": {
+      "rephrase": "1",
+      "persona": "1",
+      "update": "1"
+     },
+     "after": {
+      "rephrase": "0",
+      "persona": "0",
+      "update": "0"
+     },
+     "kept": false
+    }
+   }
+  },
+  "criteria": {
+   "c643:092": {
+    "repaired": true,
+    "recheck_persona": false,
+    "persona_wrong_under_matched": true,
+    "canonical_after": true,
+    "competitor_kept": true,
+    "protection_lossless": true,
+    "other_right_to_wrong": 0,
+    "reading": "repaired, competitor and protection kept, but the persona re-check failed"
+   }
+  },
+  "phase_A_B_matched_identical": true,
+  "seconds": {
+   "total": 563.7273120880127,
+   "rebuild": 432.7238783836365
+  }
+ }
+}

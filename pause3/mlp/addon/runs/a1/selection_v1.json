@@ -1,0 +1,167 @@
+{
+ "pick": null,
+ "nl_run": true,
+ "confirm_source": null,
+ "dev_cells": {
+  "S1-W8-L0": {
+   "plug_in_mean": 1.8495802799195493e-06,
+   "LB": -0.0003017059066756432,
+   "UB": 0.010122052036738488,
+   "reversal_rate": 0.0625,
+   "reversal_confirmed_halves": 0,
+   "verdict": "UNDECIDED"
+  },
+  "S1-W8-L2": {
+   "plug_in_mean": 0.0,
+   "LB": -0.0008446675834543895,
+   "UB": 0.007871120383268839,
+   "reversal_rate": 0.0,
+   "reversal_confirmed_halves": 0,
+   "verdict": "STOP"
+  },
+  "S1-W8-L4": {
+   "plug_in_mean": 6.334675021745732e-06,
+   "LB": -0.0007743495253511099,
+   "UB": 0.008614515939069303,
+   "reversal_rate": 0.0625,
+   "reversal_confirmed_halves": 0,
+   "verdict": "STOP"
+  },
+  "S1-W8-L8": {
+   "plug_in_mean": 4.007259496749925e-06,
+   "LB": -0.0011143245271619646,
+   "UB": 0.007739421537682983,
+   "reversal_rate": 0.125,
+   "reversal_confirmed_halves": 1,
+   "verdict": "STOP"
+  },
+  "S1-W8-L16": {
+   "plug_in_mean": 7.769974348383578e-07,
+   "LB": -0.0009975438684154253,
+   "UB": 0.0062918434779870355,
+   "reversal_rate": 0.0625,
+   "reversal_confirmed_halves": 0,
+   "verdict": "STOP"
+  },
+  "S2-W8-L0": {
+   "plug_in_mean": 0.00016875039040155446,
+   "LB": -0.0014121481340562503,
+   "UB": 0.011276467136249054,
+   "reversal_rate": 0.3125,
+   "reversal_confirmed_halves": 4,
+   "verdict": "UNDECIDED"
+  },
+  "S2-W8-L2": {
+   "plug_in_mean": 9.792153850488429e-05,
+   "LB": -0.0010967197441234633,
+   "UB": 0.01104650049612875,
+   "reversal_rate": 0.3125,
+   "reversal_confirmed_halves": 2,
+   "verdict": "UNDECIDED"
+  },
+  "S2-W8-L4": {
+   "plug_in_mean": 0.00023932105070025283,
+   "LB": -0.0012558061202449149,
+   "UB": 0.009642878684116877,
+   "reversal_rate": 0.375,
+   "reversal_confirmed_halves": 4,
+   "verdict": "STOP"
+  },
+  "S2-W8-L8": {
+   "plug_in_mean": 7.966543114554811e-05,
+   "LB": -0.0014084087340681993,
+   "UB": 0.010095757905505088,
+   "reversal_rate": 0.125,
+   "reversal_confirmed_halves": 2,
+   "verdict": "UNDECIDED"
+  },
+  "S2-W8-L16": {
+   "plug_in_mean": 4.0249416918202666e-05,
+   "LB": -0.0009198468337906422,
+   "UB": 0.009648839835329971,
+   "reversal_rate": 0.25,
+   "reversal_confirmed_halves": 1,
+   "verdict": "STOP"
+  },
+  "S3-W4-L0": {
+   "plug_in_mean": 0.00046667818762081937,
+   "LB": -0.00043541737345786284,
+   "UB": 0.015403672647787645,
+   "reversal_rate": 0.3125,
+   "reversal_confirmed_halves": 8,
+   "verdict": "UNDECIDED"
+  },
+  "S3-W4-L2": {
+   "plug_in_mean": 0.0003860245504406492,
+   "LB": -0.00015126614910053254,
+   "UB": 0.015545352804646362,
+   "reversal_rate": 0.5,
+   "reversal_confirmed_halves": 8,
+   "verdict": "UNDECIDED"
+  },
+  "S3-W4-L4": {
+   "plug_in_mean": 0.0005061585848010934,
+   "LB": -0.0006229687701895945,
+   "UB": 0.014472824180970704,
+   "reversal_rate": 0.3125,
+   "reversal_confirmed_halves": 8,
+   "verdict": "UNDECIDED"
+  },
+  "S3-W4-L8": {
+   "plug_in_mean": 0.00038184615141198964,
+   "LB": -0.0009091531840997528,
+   "UB": 0.014321726690947632,
+   "reversal_rate": 0.375,
+   "reversal_confirmed_halves": 5,
+   "verdict": "UNDECIDED"
+  },
+  "S3-W4-L16": {
+   "plug_in_mean": 0.0005642086034876336,
+   "LB": -0.000604339943742496,
+   "UB": 0.013405349546608464,
+   "reversal_rate": 0.375,
+   "reversal_confirmed_halves": 8,
+   "verdict": "UNDECIDED"
+  },
+  "S3-W8-L0": {
+   "plug_in_mean": 0.0005501155994893842,
+   "LB": -0.0012891745877753392,
+   "UB": 0.014437367109321945,
+   "reversal_rate": 0.375,
+   "reversal_confirmed_halves": 9,
+   "verdict": "UNDECIDED"
+  },
+  "S3-W8-L2": {
+   "plug_in_mean": 0.0005343639878539782,
+   "LB": -0.0005817707015553537,
+   "UB": 0.0144404860317957,
+   "reversal_rate": 0.25,
+   "reversal_confirmed_halves": 4,
+   "verdict": "UNDECIDED"
+  },
+  "S3-W8-L4": {
+   "plug_in_mean": 0.0005598973748181819,
+   "LB": -0.001264589922970271,
+   "UB": 0.014667214379944107,
+   "reversal_rate": 0.3125,
+   "reversal_confirmed_halves": 6,
+   "verdict": "UNDECIDED"
+  },
+  "S3-W8-L8": {
+   "plug_in_mean": 0.0002399462735970313,
+   "LB": -0.001896022198693662,
+   "UB": 0.013352206656411254,
+   "reversal_rate": 0.125,
+   "reversal_confirmed_halves": 4,
+   "verdict": "UNDECIDED"
+  },
+  "S3-W8-L16": {
+   "plug_in_mean": 5.472120897067169e-05,
+   "LB": -0.0007251121611743979,
+   "UB": 0.011040486355529084,
+   "reversal_rate": 0.125,
+   "reversal_confirmed_halves": 0,
+   "verdict": "UNDECIDED"
+  }
+ }
+}

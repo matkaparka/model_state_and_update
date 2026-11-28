@@ -1,0 +1,8 @@
+{
+ "split": "unit",
+ "families": "0:16",
+ "futures": 8,
+ "lr": 0.1,
+ "variant": "order",
+ "note": "diagnostic pseudo twins (different public histories); not part of any verdict"
+}

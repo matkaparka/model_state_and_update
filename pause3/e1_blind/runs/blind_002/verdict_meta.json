@@ -1,0 +1,6 @@
+{
+ "records": 86000,
+ "batches": 860,
+ "all_workers_blind": true,
+ "seconds": 72.4
+}

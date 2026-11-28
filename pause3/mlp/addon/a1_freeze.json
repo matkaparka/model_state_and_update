@@ -1,0 +1,12 @@
+{
+  "files": {
+    "../p3m_accept.py": "8b24462fa1be35ab2b04dcf95e03a24b54387b12ff9925adcd187646ab052cc4",
+    "../p3m_core.py": "19b8af44406c2a63e2faab0503e42399746904e432eada1e0614d6bf2eb2a061",
+    "../p3m_e1.py": "b07fb0c69d13029e6de043043340af5fe4b63e2d6d9c43160ce57130acd10d17",
+    "PLAN_A1.md": "9844a7be267da1d371b54e7fde875a1e7b19d1cb5295763634eef048c4e859a3",
+    "a1_e2.py": "fb69f782944a9a5a2c1581d79427c586bb811d75c6b17fbafbfacb77f56a3c4b",
+    "a1_env.py": "3933e21c3fd4519ec0cf2f613de55d635eff6cb79b992dbf97b2a7afe569ff59",
+    "a1_run.py": "0f02bf5592770f7cdafb8271015a512f78397f1b80190cdce9bd3d3562a39459",
+    "test_a1.py": "76c675c7359b6b7c91c4f6ec74e8a9553edb28cedbff520c5b0b210e21120637"
+  }
+}

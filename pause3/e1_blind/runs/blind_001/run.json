@@ -1,0 +1,29 @@
+{
+ "plan_sha16": "54160f4374b76ae4",
+ "code_sha256": "56bd921bd44407983ef84ab3a2b4da0c3d69c3a41620280db981ec5b11c73c30",
+ "code_files": [
+  "e1_blind/bt_pop.py",
+  "e1_blind/bt_decide.py",
+  "e1_blind/bt_run.py",
+  "e1_blind/bt_score.py",
+  "mlp/p3m_e1.py",
+  "mlp/p3m_core.py",
+  "capacity/cap_analysis.py",
+  "capacity/cap_data.py"
+ ],
+ "smoke": false,
+ "reps": 2000,
+ "workers": 28,
+ "n_conditions": 86,
+ "batch": {
+  "mlp": 25,
+  "qwen": 200
+ },
+ "python": "3.12.14",
+ "numpy": "2.5.4",
+ "started": "2026-11-27 08:46:58",
+ "records": 172000,
+ "batches": 3870,
+ "all_workers_blind": true,
+ "seconds": 126.0
+}

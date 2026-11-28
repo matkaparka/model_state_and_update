@@ -1,0 +1,16 @@
+{
+ "freeze_sha256": "c339910a4c950d380071cd9c65f29cbb746171b9b9afef23f36edddc43b60452",
+ "started": "2026-11-28T02:42:29Z",
+ "steps": [
+  "acceptance S2-W8: pass {'warm_ok': True, 'gain_A': 0.155426025390625, 'gain_B': 0.13641357421875, 'gain_ok': True, 'damage_holders': ['A', 'B', 'alt', 'prio'], 'damage_ok': True, 'passed': True, 'alt_J': 0.7615433631065605}",
+  "acceptance S3-W4: pass {'warm_ok': True, 'gain_A': 0.14569091796875, 'gain_B': 0.137451171875, 'gain_ok': True, 'damage_holders': ['alt', 'prio'], 'damage_ok': True, 'passed': True, 'alt_J': 0.8117149200762181}",
+  "acceptance S3-W8: pass {'warm_ok': True, 'gain_A': 0.107177734375, 'gain_B': 0.114959716796875, 'gain_ok': True, 'damage_holders': ['alt', 'prio'], 'damage_ok': True, 'passed': True, 'alt_J': 0.8523342347932109}",
+  "NL fallback triggered: every S3 development cell has a plug-in margin below 0.01",
+  "acceptance NL-W4: FAIL {'warm_ok': False, 'gain_A': -0.003173828125, 'gain_B': -0.00018310546875, 'gain_ok': False, 'damage_holders': [], 'damage_ok': False, 'passed': False, 'alt_J': 0.3391901547027028}",
+  "acceptance NL-W8: FAIL {'warm_ok': False, 'gain_A': 0.005615234375, 'gain_B': 0.0113525390625, 'gain_ok': False, 'damage_holders': [], 'damage_ok': False, 'passed': False, 'alt_J': 0.33256249336299043}",
+  "L* selection: None",
+  "confirmation sources: S1-W8 and ('S3', 4)",
+  "no L*: E2 not run"
+ ],
+ "finished": "2026-11-28T02:42:49Z"
+}

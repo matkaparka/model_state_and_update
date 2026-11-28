@@ -1,0 +1,109 @@
+{
+ "cell": "corr/off",
+ "streams": {
+  "D0": {
+   "eligible": 448,
+   "kept_right_turned_wrong_under_092": 12,
+   "protection": 343,
+   "protection_right_to_wrong": 13,
+   "protection_wrong_to_right": 1,
+   "table_digest_corr": "9fba7f5c592e9b99540051a89988768707776540c68a47438162d639d634630a",
+   "n_entries": 1042
+  },
+  "D1": {
+   "eligible": 458,
+   "kept_right_turned_wrong_under_092": 6,
+   "protection": 431,
+   "protection_right_to_wrong": 10,
+   "protection_wrong_to_right": 3,
+   "table_digest_corr": "6189b3ecf70c2bedb85d17caea531cc9d403029735ba8953fb2d4f851736f3da",
+   "n_entries": 1058
+  },
+  "D2": {
+   "eligible": 447,
+   "kept_right_turned_wrong_under_092": 5,
+   "protection": 411,
+   "protection_right_to_wrong": 18,
+   "protection_wrong_to_right": 3,
+   "table_digest_corr": "902545ab037aa8065a5ce0efc457cef763ab59a98f04a48a416766c1009adac9",
+   "n_entries": 1074
+  },
+  "D3": {
+   "eligible": 478,
+   "kept_right_turned_wrong_under_092": 3,
+   "protection": 447,
+   "protection_right_to_wrong": 5,
+   "protection_wrong_to_right": 2,
+   "table_digest_corr": "ad3514fe9253a85a184d8e71142d4680c4468cafe347075b8f88238a6486e5c6",
+   "n_entries": 1051
+  }
+ },
+ "degraded": [
+  {
+   "stream": "D1",
+   "uid": "5:45882:1ffd2fb4cf19",
+   "entry": 670,
+   "write_step": 5,
+   "subject": "Conrad C. Lautenbacher",
+   "relation": "award received",
+   "answer": "Allan D. Emil Memorial Award",
+   "update": "What award was received by Conrad C. Lautenbacher?",
+   "rephrase": "Which award was presented to Conrad C. Lautenbacher?",
+   "persona": "Arrr! What treasure of an award did Conrad C. Lautenbacher lay claim to, me heartie?",
+   "write": {
+    "ok": "1",
+    "reg": "2",
+    "own": "1"
+   },
+   "end_matched": {
+    "ok": "0",
+    "reg": "6",
+    "own": "3"
+   },
+   "end_uniform092": {
+    "ok": "1",
+    "reg": "2",
+    "own": "1"
+   },
+   "threshold_corr": 0.9
+  },
+  {
+   "stream": "D2",
+   "uid": "3:33537:d9bb6417877e",
+   "entry": 408,
+   "write_step": 3,
+   "subject": "Øyasletta",
+   "relation": "located in the administrative territorial entity",
+   "answer": "Orkland Municipality",
+   "update": "In which administrative territorial entity is Øyasletta located?",
+   "rephrase": "What administrative territorial entity is Øyasletta situated in?",
+   "persona": "Where Øyasletta stay?",
+   "write": {
+    "ok": "1",
+    "reg": "2",
+    "own": "1"
+   },
+   "end_matched": {
+    "ok": "0",
+    "reg": "6",
+    "own": "3"
+   },
+   "end_uniform092": {
+    "ok": "1",
+    "reg": "2",
+    "own": "1"
+   },
+   "threshold_corr": 0.9
+  }
+ ],
+ "totals": {
+  "eligible": 1831,
+  "kept_right_turned_wrong_under_092": 26,
+  "protection": 1632,
+  "protection_right_to_wrong": 46,
+  "protection_wrong_to_right": 9,
+  "n_entries": 4225,
+  "degraded": 2,
+  "degraded_repaired_by_092": 2
+ }
+}

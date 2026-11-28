@@ -1,0 +1,6 @@
+{
+ "prefixes": 28,
+ "futures": 16,
+ "from_run": "runs/e1_dev_exploratory",
+ "dev_verdict": "UNDECIDED: 区间跨 δ → 精度不足"
+}

@@ -1,0 +1,16 @@
+{
+ "split": "confirm",
+ "split_code": 13,
+ "families": "0:64",
+ "futures": 16,
+ "lr": 0.1,
+ "variant": "order",
+ "lams": [
+  0.0,
+  0.001,
+  0.002
+ ],
+ "n_continuations": 6144,
+ "seconds": 3.4,
+ "code_sha": "9253d46d460d42c265153029684c38f8640acd396aaf5942c08f93bf986b9896"
+}

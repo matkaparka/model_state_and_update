@@ -1,0 +1,16 @@
+{
+ "gpu": "NVIDIA GeForce RTX 4090 (one GPU per rented cloud instance)",
+ "hours": {
+  "language_screens": 2.2437,
+  "memory_development": 2.6155999999999997,
+  "repair_replay": 0.4469,
+  "memory_followup_confirmation": 2.1467,
+  "replay_c10_development": 1.6369,
+  "replay_mini_confirmation": 6.117929928333333,
+  "replay_factorial_block": 5.1368
+ },
+ "total": 20.344529928333333,
+ "sessions": 11,
+ "hosts": 7,
+ "note": "GPU hours of the billed cloud sessions by purpose; sessions and hosts are counts of billed sessions and of distinct host machines. Summed from the author's cloud records, which are not published."
+}

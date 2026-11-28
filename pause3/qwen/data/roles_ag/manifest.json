@@ -1,0 +1,254 @@
+{
+ "dataset": {
+  "repo": "fancyzhx/ag_news",
+  "revision": "eb185aade064a813bc0b7f42de02595523103ca4",
+  "parquet": {
+   "train": {
+    "sha256": "fc508d6d9868594e3da960a8cfeb63ab5a4746598b93428c224397080c1f52ee",
+    "rows": 120000
+   },
+   "test": {
+    "sha256": "71de87ec66bc5737752a2502204dfa6d7fe9856ade3ea444dc6317789a4f13fb",
+    "rows": 7600
+   }
+  }
+ },
+ "tokenizer_json_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+ "template": "Article: {text}\nQuestion: Which topic is the article about?\n{options}\nAnswer with A, B, C or D.\nAnswer:",
+ "names": [
+  "World",
+  "Sports",
+  "Business",
+  "Sci/Tech"
+ ],
+ "letters": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "letter_ids": [
+  362,
+  425,
+  356,
+  422
+ ],
+ "rotation": "arrangement r: letter j shows category (j + r) mod 4; four arrangements per item",
+ "max_tokens": 512,
+ "roles": {
+  "write": 0.55,
+  "feedback": 0.15,
+  "probe": 0.05,
+  "eval": 0.25
+ },
+ "split_ratio_dev": 0.6666666666666666,
+ "tasks": {
+  "agnews": {
+   "raw_counts": {
+    "train": 120000,
+    "test": 7600
+   },
+   "raw_labels": {
+    "train": {
+     "0": 30000,
+     "1": 30000,
+     "2": 30000,
+     "3": 30000
+    },
+    "test": {
+     "0": 1900,
+     "1": 1900,
+     "2": 1900,
+     "3": 1900
+    }
+   },
+   "too_long": {
+    "n": 0,
+    "ids": []
+   },
+   "grouping": {
+    "rule": "normalized text identical, or word 3-gram Jaccard >= 0.4",
+    "unique_texts": 127439,
+    "near_duplicate_pairs": 18484,
+    "groups": 114558,
+    "items_in_multi_item_groups": 22666,
+    "largest": [
+     53,
+     32,
+     31,
+     28,
+     22
+    ],
+    "blind_groups": 7529
+   },
+   "train_removed_connected_to_blind": 2064,
+   "pools": {
+    "blind/old": {
+     "items": 3839,
+     "groups": 3806,
+     "per_class": [
+      970,
+      960,
+      979,
+      930
+     ]
+    },
+    "blind/quality": {
+     "items": 3761,
+     "groups": 3723,
+     "per_class": [
+      930,
+      940,
+      921,
+      970
+     ]
+    },
+    "confirm/eval/E1_old": {
+     "items": 1707,
+     "groups": 1518,
+     "per_class": [
+      430,
+      404,
+      449,
+      424
+     ]
+    },
+    "confirm/eval/E1_quality": {
+     "items": 1648,
+     "groups": 1521,
+     "per_class": [
+      409,
+      427,
+      416,
+      396
+     ]
+    },
+    "confirm/eval/E2_old": {
+     "items": 1649,
+     "groups": 1493,
+     "per_class": [
+      400,
+      362,
+      458,
+      429
+     ]
+    },
+    "confirm/eval/E2_quality": {
+     "items": 1645,
+     "groups": 1502,
+     "per_class": [
+      440,
+      414,
+      403,
+      388
+     ]
+    },
+    "confirm/eval/E3_old": {
+     "items": 1633,
+     "groups": 1497,
+     "per_class": [
+      409,
+      404,
+      394,
+      426
+     ]
+    },
+    "confirm/eval/E3_quality": {
+     "items": 1696,
+     "groups": 1530,
+     "per_class": [
+      424,
+      401,
+      402,
+      469
+     ]
+    },
+    "confirm/feedback": {
+     "items": 5969,
+     "groups": 5373,
+     "per_class": [
+      1469,
+      1482,
+      1512,
+      1506
+     ]
+    },
+    "confirm/probe": {
+     "items": 1918,
+     "groups": 1762,
+     "per_class": [
+      494,
+      501,
+      442,
+      481
+     ]
+    },
+    "confirm/write": {
+     "items": 21607,
+     "groups": 19511,
+     "per_class": [
+      5341,
+      5459,
+      5396,
+      5411
+     ]
+    },
+    "dev/eval/old": {
+     "items": 9832,
+     "groups": 8952,
+     "per_class": [
+      2414,
+      2514,
+      2471,
+      2433
+     ]
+    },
+    "dev/eval/quality": {
+     "items": 9939,
+     "groups": 8965,
+     "per_class": [
+      2509,
+      2469,
+      2419,
+      2542
+     ]
+    },
+    "dev/feedback": {
+     "items": 11792,
+     "groups": 10716,
+     "per_class": [
+      3022,
+      2999,
+      2922,
+      2849
+     ]
+    },
+    "dev/probe": {
+     "items": 3879,
+     "groups": 3531,
+     "per_class": [
+      971,
+      992,
+      959,
+      957
+     ]
+    },
+    "dev/write": {
+     "items": 43022,
+     "groups": 39158,
+     "per_class": [
+      10854,
+      10889,
+      10720,
+      10559
+     ]
+    }
+   },
+   "tokens": {
+    "mean": 93.1339217435636,
+    "max": 412
+   },
+   "items_sha256": "a11b945bc41321ab889d940d89fcb45bea3d33b8011124fde421d952bf7fce18"
+  }
+ }
+}

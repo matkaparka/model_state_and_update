@@ -1,0 +1,16 @@
+{
+ "split": "dev_v1",
+ "split_code": 22,
+ "families": "0:16",
+ "futures": 8,
+ "lr": 0.1,
+ "variant": "one",
+ "lams": [
+  0.0,
+  0.001,
+  0.002
+ ],
+ "n_continuations": 768,
+ "seconds": 2.66,
+ "code_sha": "9253d46d460d42c265153029684c38f8640acd396aaf5942c08f93bf986b9896"
+}

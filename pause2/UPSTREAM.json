@@ -1,0 +1,75 @@
+{
+ "repository": "https://github.com/matkaparka/LLM_Localized_Knowledge_Editing",
+ "commit": "8e8363c",
+ "files": {
+  "pause2/experiments/self_observation_008/so_data.py": {
+   "source": "experiments/self_observation_008/so_data.py",
+   "git_blob": "55f68c835c9fbc2b6497c3f34d424f7e2ed4c31a",
+   "sha256": "0e985c427a606817c21329a356909e91dd5bcbf6132f576684fc0a0c606b11d3"
+  },
+  "pause2/experiments/self_observation_008/so_fetch.py": {
+   "source": "experiments/self_observation_008/so_fetch.py",
+   "git_blob": "65a8bd67611366909022fadd2de1fb4b547c6146",
+   "sha256": "e8181f7667fcafb346777a6986f383f0e0a0ed84e8fd42dc8bb4417aa02ce52d"
+  },
+  "pause2/experiments/self_observation_008/so_model.py": {
+   "source": "experiments/self_observation_008/so_model.py",
+   "git_blob": "374890c7ae0339d36852c0399df8cac3c71a99cd",
+   "sha256": "389db12345fc7872ed924d57c08036d0168c7e055842d9b9951b8d7fd2a2cf93"
+  },
+  "pause2/experiments/self_observation_008/so_policy.py": {
+   "source": "experiments/self_observation_008/so_policy.py",
+   "git_blob": "50607ed2de3f06fc5b5ae837bb3aa6a115066ef7",
+   "sha256": "aeffbebaf686fa40460f71c6c1416605b5741a148a3285e6f231f540142b9fc0"
+  },
+  "pause2/experiments/reversal_pilot_009/rv_editor.py": {
+   "source": "experiments/reversal_pilot_009/rv_editor.py",
+   "git_blob": "69f69cb739ec03f23eca8db2c9cf3341498db849",
+   "sha256": "73f66b0ddc2c19c3b29fe1ab9fe106355b8729e42ba05668cd2bb21924ef37cb"
+  },
+  "pause2/experiments/reversal_pilot_009/rv_policy.py": {
+   "source": "experiments/reversal_pilot_009/rv_policy.py",
+   "git_blob": "e4854152519b5ec6b047e96114d06e77bcae1bf7",
+   "sha256": "e2610cd99251fbff407cea1f9d568329a6c142426a5abe91aa090b452a031c40"
+  },
+  "pause2/experiments/key_thresholds_010/kt_core.py": {
+   "source": "experiments/key_thresholds_010/kt_core.py",
+   "git_blob": "c22b0e80b176ddbd932e978b8a9131a47b3c7189",
+   "sha256": "e52f3cac81b072d475aa27e39b12fe5106c13dacce8d6234090c2df967df9bfd"
+  },
+  "pause2/experiments/editor_compare_011/ec_data.py": {
+   "source": "experiments/editor_compare_011/ec_data.py",
+   "git_blob": "6aabf52a13a24e2fb81eb71a7f231490263b85de",
+   "sha256": "d56b51b6215d949fc597d2f3e4389f638a1ed6c32aa9730d3e2ef42f796fc73f"
+  },
+  "pause2/experiments/editor_compare_011/ec_eval.py": {
+   "source": "experiments/editor_compare_011/ec_eval.py",
+   "git_blob": "d35c9fbe7d3264a49c02d9360b12976bd5edb102",
+   "sha256": "af8c6fbc5bf22c0e480887fe6aaf140f7095b6047c25b1c56da483e20f3e922c"
+  },
+  "pause2/experiments/field_prefix_ablation_012/fp_core.py": {
+   "source": "experiments/field_prefix_ablation_012/fp_core.py",
+   "git_blob": "a51a6923783f1f886abcc39c6b490402e4f7dd30",
+   "sha256": "c6bde53fce07a02088db684c2bf5c38938ca2b752788a8ee54881c5018e22b67"
+  },
+  "pause2/experiments/field_prefix_ablation_012/fp_data.py": {
+   "source": "experiments/field_prefix_ablation_012/fp_data.py",
+   "git_blob": "2e99f6ba4a5a78ba239ccaf7a71d3538f000ef24",
+   "sha256": "ffc7d777fc6aba6175e44f3577e0997ca93a6e005678fd846918a54d9670c62a"
+  },
+  "pause2/experiments/field_prefix_ablation_012/config_dev.json": {
+   "source": "experiments/field_prefix_ablation_012/config_dev.json",
+   "git_blob": "a697615c6a7c9e1c423f380ed668e28c6b1975c8",
+   "sha256": "2a5f828efe5bbb06caf109df468bc6a026c11e453d0d96713962e2e6259b3d53"
+  },
+  "pause2/experiments/field_prefix_ablation_012/fp_run.py": {
+   "source": "experiments/field_prefix_ablation_012/fp_run.py",
+   "git_blob": "edd8ff4a7aec81d6d0accd473f91ff14d6d2e208",
+   "sha256": "9dcb19b64d14400997de9233fa541d24e37c06001a04f660ea50bbe75e36ed18"
+  },
+  "pause2/results/qwen3_0.6b_base_acquisition_001/listing.json": {
+   "source": "file listing of Qwen/Qwen3-0.6B-Base at revision da87bfb608c14b7cf20ba1ce41287e8de496c0cd (not in the public repository)",
+   "sha256": "1db14a96294c2cb8c28197b6425202cffb049cf014a1339cd3e585bfaaa1ebc9"
+  }
+ }
+}
