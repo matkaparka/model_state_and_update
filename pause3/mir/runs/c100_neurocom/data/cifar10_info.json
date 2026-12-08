@@ -1,0 +1,12 @@
+{
+ "source": "https://www.cs.toronto.edu/~kriz/cifar-10-binary.tar.gz",
+ "md5": "c32a1d4ab5d03f1284b67883e8d87530",
+ "sha256_tar": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd",
+ "arrays": {
+  "x_test": "177777c33ba79825320efa646ad04a94bdc3c80e4ebe3bd21724f8cdfd4b9d56",
+  "x_train": "9d5c2eddadb0deff02c14c350c0385aab7b1d5ff1edfeb4997c8dc8644960111",
+  "y_test": "cbb7365de8ed11f05cc4c3a1e7f78144127c5e851efd83762fb18202461230bb",
+  "y_train": "f5cfe00b0f00968c0cc5ff3b1d2de51b10e33efa277c2986f4e0fa63e58c9f4f"
+ },
+ "npz_sha256": "345496a30d180c04ab24656cc133f648daf9d7c214e5173f2f7416d80483d403"
+}

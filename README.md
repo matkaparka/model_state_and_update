@@ -123,3 +123,7 @@ the internal protocol documents, and `mir/addon/test_a4.py` imports the cloud-co
 
 Code: MIT ([LICENSE](LICENSE)). Our records and documentation: CC BY 4.0. Third-party material keeps its own terms; see
 [LICENSE-DATA.md](LICENSE-DATA.md).
+
+## Continual replay supplement
+
+The [reproduction instructions](pause3/reproduce/README-neurocomputing.md) cover the Split CIFAR-100 experiments and the three-benchmark replay analysis.

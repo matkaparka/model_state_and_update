@@ -1,0 +1,12 @@
+{
+  "files": {
+    "pause3/mir/c100/c100_analysis.py": "9caf2c53ceb119afec930dda39545863804382cd862959c25c8b7b65ff030ce0",
+    "pause3/mir/c100/c100_core.py": "513ff0fafe4a8d76d0d2d6e566b3785ad1c1a26e03aae1feb5d625147c9a7fd5",
+    "pause3/mir/c100/c100_data.py": "4c064e4ee256036a7e920651c12b05f204a15e5d595a95e04df5df7690b72629",
+    "pause3/mir/c100/c100_host.sh": "83edbbd48bbc696dba5e3714aa8c05466f31c2d74ec043a89ed84526b3575444",
+    "pause3/mir/c100/c100_run.py": "013ebb61b270726dabade58378ae5984dc76af151e591cd6ad47f6c22d01194d",
+    "pause3/mir/c100/c100_vast.py": "fa6517a808c7ec80ad8ce1808e9a0c46bd82037a670d370b4136a8d646cc8868",
+    "pause3/mir/c100/PROTOCOL_C100.md": "eef35034bfe20b087b78e0d8bbfc377df5821626c5176c8f945c172694ddc8f7",
+    "pause3/mir/c100/test_c100.py": "a6d05cd8528c90012bb2c5161115047e49873194fc61cd55afa09ed47888e49b"
+  }
+}
