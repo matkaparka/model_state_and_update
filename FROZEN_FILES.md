@@ -155,5 +155,22 @@ replacing freeze.
 | `pause3/mlp/addon/a1_freeze_v1_superseded.json` | `PLAN_A1.md` | internal protocol document in Chinese (not published) |
 | `pause3/mlp/addon/a1_freeze_v1_superseded.json` | `a1_e2.py` | published, digest matches |
 | `pause3/mlp/addon/a1_freeze_v1_superseded.json` | `a1_env.py` | published, digest matches |
+
+## Continual replay revision freezes
+
+The original freezes retain the digests referenced by the execution records. The publication projections verify the
+relocated scientific source and the available historical dependencies. Portable runners and analyses use the published
+directory layout and verify data against `SHA256SUMS.txt`. The CPU comparison recomputes the scientific statistics from
+the released stream records and checks their agreement with the reference JSON.
+
+| Original freeze | Published with matching source digest | Portable runner and analysis | Withheld entries |
+|---|---:|---:|---|
+| [`pause3/mir/c100/freeze.json`](pause3/mir/c100/freeze.json) | 5 | 0 | 3 provisioning or internal protocol files |
+| [`pause3/mir/rev_addon/freeze.json`](pause3/mir/rev_addon/freeze.json) | 4 | 2 | 3 provisioning or transfer files |
+| [`pause3/mir/rev_fix/freeze.json`](pause3/mir/rev_fix/freeze.json) | 2 | 2 | 3 provisioning or transfer files |
+
+The publication projections are [rev_addon/public_freeze.json](pause3/mir/rev_addon/public_freeze.json) and
+[rev_fix/public_freeze.json](pause3/mir/rev_fix/public_freeze.json). The former includes the two dataset digest manifests
+among its matching sources. The final projection also checks the published source of the earlier revision.
 | `pause3/mlp/addon/a1_freeze_v1_superseded.json` | `a1_run.py` | published, later version (manifest superseded) |
 | `pause3/mlp/addon/a1_freeze_v1_superseded.json` | `test_a1.py` | published, later version (manifest superseded) |

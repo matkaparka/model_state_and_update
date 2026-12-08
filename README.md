@@ -1,7 +1,7 @@
 # Model state and the next update: code and records
 
 Code, frozen protocol manifests and per-unit run records for the manuscript *When does model state matter for
-choosing the next update?* (Lihan Xu, 2026).
+choosing the next update?* (L. Xu, 2026).
 
 The study asks whether reading a learner's current state improves its next update when the observed training history
 is fixed. Two states that share the same public record take every candidate action on common futures; the
@@ -25,7 +25,7 @@ manifests (`pause3/...`, `pause2/...`) resolves as written.
 | `pause3/qwen/` | Eligibility screens of two language-task pairs (BoolQ with WiC, BoolQ with AG News), reported in an appendix. |
 | `pause3/repair/` | Replay of single-slot repairs of two observed errors, reported in an appendix. |
 | `pause3/reproduce/` | Recomputation of every number reported in the manuscript from the records (CPU), and the main tables. |
-| `pause2/` | Modules of the earlier local editor that `capacity/` and `repair/` import, copied unchanged from https://github.com/matkaparka/LLM_Localized_Knowledge_Editing at commit `8e8363c` (`pause2/UPSTREAM.json` lists their git blob hashes), and the pinned file listing of Qwen3-0.6B-Base. |
+| `pause2/` | Modules of the earlier local editor that `capacity/` and `repair/` import, copied unchanged from the upstream repository at commit `8e8363c` (`pause2/UPSTREAM.json` identifies the repository and lists its git blob hashes), and the pinned file listing of Qwen3-0.6B-Base. |
 
 `FROZEN_FILES.md` checks every freeze-manifest entry against this repository. `SHA256SUMS.txt` lists the digest of
 every file.
@@ -67,10 +67,8 @@ published file as before.
 | Language-task screens (appendix) | `qwen/runs/eligibility`, `diag_wic`, `ag_elig`, `e1_dev_exploratory` | `qwen/p3q_*.py` (not part of `run_all.py`) |
 | Repair replay (appendix) | `repair/runs/replay_001`, `repair/data/find.json` | `repair/rp_analysis.py` (not part of `run_all.py`) |
 
-Some analysis records store their verdicts as short Chinese labels, for example
-`STOP: 余量上限低于 δ → ...` ("the margin's upper limit is below δ") and `UNDECIDED: 区间跨 δ → 精度不足` ("the interval
-spans δ; precision is insufficient"). Many code comments are also in Chinese; the code is published unchanged because
-the run records and freeze manifests hold its digests.
+Some analysis verdicts and source comments retain their original language. The earlier scientific code and records
+retain their archived digests.
 
 ## Rerunning the experiments
 
@@ -126,4 +124,4 @@ Code: MIT ([LICENSE](LICENSE)). Our records and documentation: CC BY 4.0. Third-
 
 ## Continual replay supplement
 
-The [reproduction instructions](pause3/reproduce/README-neurocomputing.md) cover the Split CIFAR-100 experiments and the three-benchmark replay analysis.
+The [reproduction instructions](pause3/reproduce/README-neurocomputing.md) cover the three-benchmark replay analysis and its revisions. The revision package includes the GroupNorm and learning-rate controls, replay-memory and BatchNorm momentum sweeps, and the comparison of chronological with shuffled all-seen recalibration.

@@ -1,0 +1,1868 @@
+{
+  "endpoint": "final task",
+  "maximum_batch_size": 500,
+  "procedure": "Reconstruct the deterministic stream and reservoir, verify final reservoir SHA against the revision CIFAR-10 records and the archival CIFAR-100 ER, then apply the exact frozen recalibration array_split rule.",
+  "configurations": {
+    "cifar10_M200": [
+      {
+        "stream": "c10-dev-0",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 200,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-1",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 200,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-2",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 200,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-3",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 200,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-4",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 200,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-5",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 200,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-6",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 200,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-7",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 200,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-8",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 200,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-9",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 200,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-10",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 200,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-11",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 200,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-12",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 200,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-13",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 200,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-14",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 200,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      }
+    ],
+    "cifar10_M500": [
+      {
+        "stream": "c10-dev-0",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 500,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-1",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 500,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-2",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 500,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-3",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 500,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-4",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 500,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-5",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 500,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-6",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 500,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-7",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 500,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-8",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 500,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-9",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 500,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-10",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 500,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-11",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 500,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-12",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 500,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-13",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 500,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-14",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 500,
+          "batches": 1,
+          "tasks_per_batch": {
+            "5": 1
+          },
+          "classes_per_batch": {
+            "10": 1
+          }
+        }
+      }
+    ],
+    "cifar10_M1000": [
+      {
+        "stream": "c10-dev-0",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 1000,
+          "batches": 2,
+          "tasks_per_batch": {
+            "5": 2
+          },
+          "classes_per_batch": {
+            "10": 2
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-1",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 1000,
+          "batches": 2,
+          "tasks_per_batch": {
+            "5": 2
+          },
+          "classes_per_batch": {
+            "10": 2
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-2",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 1000,
+          "batches": 2,
+          "tasks_per_batch": {
+            "5": 2
+          },
+          "classes_per_batch": {
+            "10": 2
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-3",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 1000,
+          "batches": 2,
+          "tasks_per_batch": {
+            "5": 2
+          },
+          "classes_per_batch": {
+            "10": 2
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-4",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 1000,
+          "batches": 2,
+          "tasks_per_batch": {
+            "5": 2
+          },
+          "classes_per_batch": {
+            "10": 2
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-5",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 1000,
+          "batches": 2,
+          "tasks_per_batch": {
+            "5": 2
+          },
+          "classes_per_batch": {
+            "10": 2
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-6",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 1000,
+          "batches": 2,
+          "tasks_per_batch": {
+            "5": 2
+          },
+          "classes_per_batch": {
+            "10": 2
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-7",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 1000,
+          "batches": 2,
+          "tasks_per_batch": {
+            "5": 2
+          },
+          "classes_per_batch": {
+            "10": 2
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-8",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 1000,
+          "batches": 2,
+          "tasks_per_batch": {
+            "5": 2
+          },
+          "classes_per_batch": {
+            "10": 2
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-9",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 1000,
+          "batches": 2,
+          "tasks_per_batch": {
+            "5": 2
+          },
+          "classes_per_batch": {
+            "10": 2
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-10",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 1000,
+          "batches": 2,
+          "tasks_per_batch": {
+            "5": 2
+          },
+          "classes_per_batch": {
+            "10": 2
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-11",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 1000,
+          "batches": 2,
+          "tasks_per_batch": {
+            "5": 2
+          },
+          "classes_per_batch": {
+            "10": 2
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-12",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 1000,
+          "batches": 2,
+          "tasks_per_batch": {
+            "5": 2
+          },
+          "classes_per_batch": {
+            "10": 2
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-13",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 1000,
+          "batches": 2,
+          "tasks_per_batch": {
+            "5": 2
+          },
+          "classes_per_batch": {
+            "10": 2
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-14",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 1000,
+          "batches": 2,
+          "tasks_per_batch": {
+            "5": 2
+          },
+          "classes_per_batch": {
+            "10": 2
+          }
+        }
+      }
+    ],
+    "cifar10_M2000": [
+      {
+        "stream": "c10-dev-0",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 2000,
+          "batches": 4,
+          "tasks_per_batch": {
+            "5": 4
+          },
+          "classes_per_batch": {
+            "10": 4
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-1",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 2000,
+          "batches": 4,
+          "tasks_per_batch": {
+            "5": 4
+          },
+          "classes_per_batch": {
+            "10": 4
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-2",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 2000,
+          "batches": 4,
+          "tasks_per_batch": {
+            "5": 4
+          },
+          "classes_per_batch": {
+            "10": 4
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-3",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 2000,
+          "batches": 4,
+          "tasks_per_batch": {
+            "5": 4
+          },
+          "classes_per_batch": {
+            "10": 4
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-4",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 2000,
+          "batches": 4,
+          "tasks_per_batch": {
+            "5": 4
+          },
+          "classes_per_batch": {
+            "10": 4
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-5",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 2000,
+          "batches": 4,
+          "tasks_per_batch": {
+            "5": 4
+          },
+          "classes_per_batch": {
+            "10": 4
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-6",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 2000,
+          "batches": 4,
+          "tasks_per_batch": {
+            "5": 4
+          },
+          "classes_per_batch": {
+            "10": 4
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-7",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 2000,
+          "batches": 4,
+          "tasks_per_batch": {
+            "5": 4
+          },
+          "classes_per_batch": {
+            "10": 4
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-8",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 2000,
+          "batches": 4,
+          "tasks_per_batch": {
+            "5": 4
+          },
+          "classes_per_batch": {
+            "10": 4
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-9",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 2000,
+          "batches": 4,
+          "tasks_per_batch": {
+            "5": 4
+          },
+          "classes_per_batch": {
+            "10": 4
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-10",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 2000,
+          "batches": 4,
+          "tasks_per_batch": {
+            "5": 4
+          },
+          "classes_per_batch": {
+            "10": 4
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-11",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 2000,
+          "batches": 4,
+          "tasks_per_batch": {
+            "5": 4
+          },
+          "classes_per_batch": {
+            "10": 4
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-12",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 2000,
+          "batches": 4,
+          "tasks_per_batch": {
+            "5": 4
+          },
+          "classes_per_batch": {
+            "10": 4
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-13",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 2000,
+          "batches": 4,
+          "tasks_per_batch": {
+            "5": 4
+          },
+          "classes_per_batch": {
+            "10": 4
+          }
+        }
+      },
+      {
+        "stream": "c10-dev-14",
+        "seen_recal": {
+          "images": 47500,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 95
+          },
+          "classes_per_batch": {
+            "2": 95
+          }
+        },
+        "mem_recal": {
+          "images": 2000,
+          "batches": 4,
+          "tasks_per_batch": {
+            "5": 4
+          },
+          "classes_per_batch": {
+            "10": 4
+          }
+        }
+      }
+    ],
+    "cifar100_M5000": [
+      {
+        "stream": "c100_s00",
+        "seen_recal": {
+          "images": 47400,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 76,
+            "2": 19
+          },
+          "classes_per_batch": {
+            "5": 76,
+            "6": 2,
+            "7": 1,
+            "8": 1,
+            "10": 15
+          }
+        },
+        "mem_recal": {
+          "images": 5000,
+          "batches": 10,
+          "tasks_per_batch": {
+            "19": 9,
+            "20": 1
+          },
+          "classes_per_batch": {
+            "93": 1,
+            "94": 6,
+            "95": 2,
+            "100": 1
+          }
+        }
+      },
+      {
+        "stream": "c100_s01",
+        "seen_recal": {
+          "images": 47400,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 76,
+            "2": 19
+          },
+          "classes_per_batch": {
+            "5": 76,
+            "6": 1,
+            "7": 1,
+            "8": 2,
+            "10": 15
+          }
+        },
+        "mem_recal": {
+          "images": 5000,
+          "batches": 10,
+          "tasks_per_batch": {
+            "19": 9,
+            "20": 1
+          },
+          "classes_per_batch": {
+            "93": 1,
+            "94": 5,
+            "95": 3,
+            "99": 1
+          }
+        }
+      },
+      {
+        "stream": "c100_s02",
+        "seen_recal": {
+          "images": 47400,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 76,
+            "2": 19
+          },
+          "classes_per_batch": {
+            "5": 76,
+            "6": 1,
+            "7": 2,
+            "8": 1,
+            "10": 15
+          }
+        },
+        "mem_recal": {
+          "images": 5000,
+          "batches": 10,
+          "tasks_per_batch": {
+            "19": 9,
+            "20": 1
+          },
+          "classes_per_batch": {
+            "93": 3,
+            "94": 2,
+            "95": 4,
+            "100": 1
+          }
+        }
+      },
+      {
+        "stream": "c100_s03",
+        "seen_recal": {
+          "images": 47400,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 76,
+            "2": 19
+          },
+          "classes_per_batch": {
+            "5": 76,
+            "6": 1,
+            "7": 2,
+            "8": 1,
+            "10": 15
+          }
+        },
+        "mem_recal": {
+          "images": 5000,
+          "batches": 10,
+          "tasks_per_batch": {
+            "19": 9,
+            "20": 1
+          },
+          "classes_per_batch": {
+            "94": 4,
+            "95": 5,
+            "99": 1
+          }
+        }
+      },
+      {
+        "stream": "c100_s04",
+        "seen_recal": {
+          "images": 47400,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 76,
+            "2": 19
+          },
+          "classes_per_batch": {
+            "5": 76,
+            "6": 1,
+            "7": 2,
+            "8": 1,
+            "10": 15
+          }
+        },
+        "mem_recal": {
+          "images": 5000,
+          "batches": 10,
+          "tasks_per_batch": {
+            "19": 9,
+            "20": 1
+          },
+          "classes_per_batch": {
+            "94": 2,
+            "95": 7,
+            "98": 1
+          }
+        }
+      },
+      {
+        "stream": "c100_s05",
+        "seen_recal": {
+          "images": 47400,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 76,
+            "2": 19
+          },
+          "classes_per_batch": {
+            "5": 76,
+            "6": 2,
+            "7": 1,
+            "8": 1,
+            "10": 15
+          }
+        },
+        "mem_recal": {
+          "images": 5000,
+          "batches": 10,
+          "tasks_per_batch": {
+            "19": 9,
+            "20": 1
+          },
+          "classes_per_batch": {
+            "94": 5,
+            "95": 4,
+            "99": 1
+          }
+        }
+      },
+      {
+        "stream": "c100_s06",
+        "seen_recal": {
+          "images": 47400,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 76,
+            "2": 19
+          },
+          "classes_per_batch": {
+            "5": 76,
+            "6": 1,
+            "7": 3,
+            "10": 15
+          }
+        },
+        "mem_recal": {
+          "images": 5000,
+          "batches": 10,
+          "tasks_per_batch": {
+            "19": 9,
+            "20": 1
+          },
+          "classes_per_batch": {
+            "94": 3,
+            "95": 6,
+            "99": 1
+          }
+        }
+      },
+      {
+        "stream": "c100_s07",
+        "seen_recal": {
+          "images": 47400,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 76,
+            "2": 19
+          },
+          "classes_per_batch": {
+            "5": 76,
+            "6": 1,
+            "7": 1,
+            "8": 2,
+            "10": 15
+          }
+        },
+        "mem_recal": {
+          "images": 5000,
+          "batches": 10,
+          "tasks_per_batch": {
+            "19": 9,
+            "20": 1
+          },
+          "classes_per_batch": {
+            "93": 1,
+            "94": 2,
+            "95": 6,
+            "97": 1
+          }
+        }
+      },
+      {
+        "stream": "c100_s08",
+        "seen_recal": {
+          "images": 47400,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 76,
+            "2": 19
+          },
+          "classes_per_batch": {
+            "5": 76,
+            "6": 2,
+            "8": 2,
+            "10": 15
+          }
+        },
+        "mem_recal": {
+          "images": 5000,
+          "batches": 10,
+          "tasks_per_batch": {
+            "19": 9,
+            "20": 1
+          },
+          "classes_per_batch": {
+            "94": 4,
+            "95": 5,
+            "99": 1
+          }
+        }
+      },
+      {
+        "stream": "c100_s09",
+        "seen_recal": {
+          "images": 47400,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 76,
+            "2": 19
+          },
+          "classes_per_batch": {
+            "5": 76,
+            "6": 2,
+            "7": 1,
+            "9": 1,
+            "10": 15
+          }
+        },
+        "mem_recal": {
+          "images": 5000,
+          "batches": 10,
+          "tasks_per_batch": {
+            "19": 9,
+            "20": 1
+          },
+          "classes_per_batch": {
+            "93": 1,
+            "95": 8,
+            "99": 1
+          }
+        }
+      },
+      {
+        "stream": "c100_s10",
+        "seen_recal": {
+          "images": 47400,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 76,
+            "2": 19
+          },
+          "classes_per_batch": {
+            "5": 76,
+            "6": 1,
+            "7": 1,
+            "8": 1,
+            "9": 1,
+            "10": 15
+          }
+        },
+        "mem_recal": {
+          "images": 5000,
+          "batches": 10,
+          "tasks_per_batch": {
+            "19": 9,
+            "20": 1
+          },
+          "classes_per_batch": {
+            "94": 3,
+            "95": 6,
+            "97": 1
+          }
+        }
+      },
+      {
+        "stream": "c100_s11",
+        "seen_recal": {
+          "images": 47400,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 76,
+            "2": 19
+          },
+          "classes_per_batch": {
+            "5": 76,
+            "6": 1,
+            "7": 2,
+            "8": 1,
+            "10": 15
+          }
+        },
+        "mem_recal": {
+          "images": 5000,
+          "batches": 10,
+          "tasks_per_batch": {
+            "19": 9,
+            "20": 1
+          },
+          "classes_per_batch": {
+            "92": 3,
+            "94": 2,
+            "95": 4,
+            "97": 1
+          }
+        }
+      },
+      {
+        "stream": "c100_s12",
+        "seen_recal": {
+          "images": 47400,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 76,
+            "2": 19
+          },
+          "classes_per_batch": {
+            "5": 76,
+            "6": 1,
+            "7": 1,
+            "8": 2,
+            "10": 15
+          }
+        },
+        "mem_recal": {
+          "images": 5000,
+          "batches": 10,
+          "tasks_per_batch": {
+            "19": 9,
+            "20": 1
+          },
+          "classes_per_batch": {
+            "94": 3,
+            "95": 6,
+            "99": 1
+          }
+        }
+      },
+      {
+        "stream": "c100_s13",
+        "seen_recal": {
+          "images": 47400,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 76,
+            "2": 19
+          },
+          "classes_per_batch": {
+            "5": 76,
+            "6": 1,
+            "7": 1,
+            "8": 1,
+            "9": 1,
+            "10": 15
+          }
+        },
+        "mem_recal": {
+          "images": 5000,
+          "batches": 10,
+          "tasks_per_batch": {
+            "19": 9,
+            "20": 1
+          },
+          "classes_per_batch": {
+            "92": 1,
+            "94": 5,
+            "95": 3,
+            "99": 1
+          }
+        }
+      },
+      {
+        "stream": "c100_s14",
+        "seen_recal": {
+          "images": 47400,
+          "batches": 95,
+          "tasks_per_batch": {
+            "1": 76,
+            "2": 19
+          },
+          "classes_per_batch": {
+            "5": 76,
+            "6": 1,
+            "7": 2,
+            "8": 1,
+            "10": 15
+          }
+        },
+        "mem_recal": {
+          "images": 5000,
+          "batches": 10,
+          "tasks_per_batch": {
+            "19": 9,
+            "20": 1
+          },
+          "classes_per_batch": {
+            "94": 4,
+            "95": 5,
+            "100": 1
+          }
+        }
+      }
+    ]
+  }
+}

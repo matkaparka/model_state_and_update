@@ -1,0 +1,36 @@
+{
+  "files": {
+    "pause3/mir/addon/a4_analysis.py": "aa951e8d91696c96d23ff3b75671d92d3971b105a8d8a33d0ef70de239f31227",
+    "pause3/mir/addon/a4_core.py": "3523bcf4112f5fff39683310e6eb56d3558aa1b1fd960c43bac04a9d8dfccdd9",
+    "pause3/mir/addon/a4_run.py": "4b6c8ec04234bd3239847728a43c0476ff45e96bcc004f3bf1517fbb3dead2c3",
+    "pause3/mir/addon/test_a4.py": "26189b24998a5cf65f1cad662659a9a29d53993bcd7ec62669e40c35936e1908",
+    "pause3/mir/c100/c100_analysis.py": "9caf2c53ceb119afec930dda39545863804382cd862959c25c8b7b65ff030ce0",
+    "pause3/mir/c100/c100_core.py": "513ff0fafe4a8d76d0d2d6e566b3785ad1c1a26e03aae1feb5d625147c9a7fd5",
+    "pause3/mir/c100/c100_data.py": "4c064e4ee256036a7e920651c12b05f204a15e5d595a95e04df5df7690b72629",
+    "pause3/mir/c100/c100_run.py": "013ebb61b270726dabade58378ae5984dc76af151e591cd6ad47f6c22d01194d",
+    "pause3/mir/c100/test_c100.py": "a6d05cd8528c90012bb2c5161115047e49873194fc61cd55afa09ed47888e49b",
+    "pause3/mir/data/mini_source.json": "c3d98d2cddd575c0f88bb0f7f3f3b1cef306a177c8ee22bbb594a2d4c4a6891f",
+    "pause3/mir/mir_analysis.py": "60af3da8e8b7ffe26ff3eaa709e12708c97020c6377c6defe2b56b3ed607d20d",
+    "pause3/mir/mir_confirm.py": "1767abbfcd5a1cfd5da374d09b98019be312f654dfd4a46489d0c928c38ee8a4",
+    "pause3/mir/mir_core.py": "108145dbe1bd60c0c4ad47b6e0913bcc558f31816e6db6b286359ec1da737464",
+    "pause3/mir/mir_data.py": "58b79692905ae80a1fcd2807403c594d49f449e9f564490f2dceea62da75e92b",
+    "pause3/mir/mir_figures.py": "2987eca9a93bc45106d7330045f8b44cf134c4ad51115889547e5f221c1f5725",
+    "pause3/mir/mir_run.py": "5ffcf55300df94fca6cbdcded8213a8d22493103a47bc43ec3658fb4fcfbf7e9",
+    "pause3/mir/rev_addon/rev_analysis.py": "445356874caf4f69ba107aec377df4207655cab317e79d8740bb10ea4b26e1cb",
+    "pause3/mir/rev_addon/rev_core.py": "9a6178ccfb078252fb0cbf74ecd28190a996499c9dc3de58410a8edbd215cf85",
+    "pause3/mir/rev_addon/rev_run.py": "79def655ae98941d1394b9ce04bf1de23347df2a9e762a814f9d25c84f517ae7",
+    "pause3/mir/rev_addon/test_rev_addon.py": "f00b57c2556d9b5dde1f4939f964d562e3aa0001022760bfe9599c5e02aba897",
+    "pause3/mir/runs/c10_dev1/cifar10_info.json": "eb101556432d9fb96d7c4b3bb82453d8c2e50861fc592e9cd1a56bfa1d282dfb",
+    "pause3/mir/runs/mini_confirm/mini_info.json": "802b2cb1861612e84da3aabfdfc28bd494169a67ec17ca121ea19d9dd9bd5a4e",
+    "pause3/mir/test_mir.py": "d6ca0a9b53a4fe7f73f07f5cb2f1eef7de527a51994e7b9cff524b1444fc794e",
+    "pause3/mir/test_mir_confirm_analysis.py": "43ff0eaa6088e3e3be1fa7f179e5b32795859fa9d99a38cd1975e051e88007bb",
+    "pause3/mir/test_mir_confirm_run.py": "427517be50900e7077204735480b8b7ff5cb15e31eac1b535a3a7ba8b02ce0d4",
+    "pause3/reproduce/release_hashes.py": "fe07936696d9b5c4934e7cb4ef02ea7a4d9336ff53445c477db71b30ec60dbac"
+  },
+  "source_freezes": {
+    "pause3/mir/addon_freeze.json": "422995158bfac98eee3f49c1da11509d6b8dd3bf74f4b9f125d9e6eba5cd17a4",
+    "pause3/mir/c100/freeze.json": "5a51267587b6aaa69d8689dd3580c85fc353b16e21dcf8272d558250f3baf1b1",
+    "pause3/mir/confirm_freeze.json": "68d932c4d2b57c1b24448ecbbb2c4f81df6473f737d661ce528dff195c1debeb",
+    "pause3/mir/rev_addon/freeze.json": "4fda45f1c1c7cfd02f74e3e739307003c1e4a94b308b98e83aceed30ca97af44"
+  }
+}

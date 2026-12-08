@@ -1,0 +1,13 @@
+{
+  "files": {
+    "pause3/manuscript/submission/neuralcomputing/experiment_addon/rev_analysis.py": "34ba9f0f89a505ad31f8ea83a627d60c0e755a5881bd7573a121102dbe65d97c",
+    "pause3/manuscript/submission/neuralcomputing/experiment_addon/rev_core.py": "9a6178ccfb078252fb0cbf74ecd28190a996499c9dc3de58410a8edbd215cf85",
+    "pause3/manuscript/submission/neuralcomputing/experiment_addon/rev_host.sh": "0473041dba72d5a04ad82dd911b3e7c69e32ddcf33865b5a93de9e16136f3005",
+    "pause3/manuscript/submission/neuralcomputing/experiment_addon/rev_run.py": "a62c76b14fcae6ef51954fef116622c8116176bb98bd90186164732d4a7f7c26",
+    "pause3/manuscript/submission/neuralcomputing/experiment_addon/rev_sync.py": "ccdf59ed55c58ac1282b6097b5f9084a68f9ba81424a2d4468101f811bae2075",
+    "pause3/manuscript/submission/neuralcomputing/experiment_addon/rev_vast.py": "508615aaf72dc83c430a9b133cf9a2fcf5d94c1258768b18230bae88148cbc1f",
+    "pause3/manuscript/submission/neuralcomputing/experiment_addon/test_rev_addon.py": "f00b57c2556d9b5dde1f4939f964d562e3aa0001022760bfe9599c5e02aba897",
+    "pause3/mir/runs/c100_neurocom/data/cifar100_info.json": "79dd86b94d3897e58ee7956cc81f61be98b173194ce9d1b06dac2f41e1cae75c",
+    "pause3/mir/runs/c10_dev1/cifar10_info.json": "eb101556432d9fb96d7c4b3bb82453d8c2e50861fc592e9cd1a56bfa1d282dfb"
+  }
+}
